@@ -2,14 +2,18 @@
 
 **面向 Codex 的跨端 UI 设计技能与组件库** · 设计 05.1 · 组件 1.0.0
 
+**[在线打开组件工作台 ↗](https://crxzychen.github.io/veil-ui/)** · [按钮与工具](https://crxzychen.github.io/veil-ui/#buttons) · [输入与选择](https://crxzychen.github.io/veil-ui/#fields) · [导航与数据](https://crxzychen.github.io/veil-ui/#data) · [弹窗与反馈](https://crxzychen.github.io/veil-ui/#feedback) · [图标库](https://crxzychen.github.io/veil-ui/#icons)
+
 Veil 给专业工具保留紧凑的工作区，把半透明材质用在侧栏、工具条和弹层。图像、正文与画布保持清晰。PC、Pad 和手机共用同一套设计参数，并分别照顾键盘、鼠标与触控。
 
 [安装技能](#安装技能) · [下载完整仓库](https://github.com/CrxzyChen/veil-ui/archive/refs/heads/main.zip) · [离线工作台与开发指南](GUIDE.md) · [组件 API](API.md) · [图标索引](svg/index.json)
 
+<a href="https://crxzychen.github.io/veil-ui/" aria-label="打开 Veil UI 在线组件工作台">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="preview/overview-dark.png">
   <img alt="Veil UI 组件工作台，左侧为组件索引，中间为材质交互预览，右侧为对象检查器" src="preview/overview-light.png" width="100%">
 </picture>
+</a>
 
 [浅色](preview/overview-light.png) · [深色](preview/overview-dark.png) · [Pad](preview/overview-pad.png) · [手机](preview/overview-phone.png)
 

@@ -1,4 +1,11 @@
 const $=id=>document.getElementById(id), ui=VeilUI, root=document.documentElement
+// Keep offline files local and open rendered documentation on the public site.
+if(location.hostname==='crxzychen.github.io'){
+  for(const link of document.querySelectorAll('#docs a[href$=".md"]')){
+    link.href='https://github.com/CrxzyChen/veil-ui/blob/main/'+link.getAttribute('href')
+  }
+  if($('channel'))$('channel').textContent='在线组件库'
+}
 const opts=xs=>xs.map(([value,label,icon,disabled=false])=>({value,label,icon,disabled}))
 const msg=(s,kind='info')=>$('toast').show(s,kind)
 const setOptions=(id,xs)=>$(id).options=opts(xs)
