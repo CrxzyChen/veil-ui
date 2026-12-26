@@ -1,0 +1,1850 @@
+{
+  "B001": {
+    "name": "home",
+    "label": "首页",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B002": {
+    "name": "grid",
+    "label": "模块",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B003": {
+    "name": "compass",
+    "label": "发现",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B004": {
+    "name": "inbox",
+    "label": "收件箱",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B005": {
+    "name": "layers",
+    "label": "图层",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B006": {
+    "name": "search",
+    "label": "搜索",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B007": {
+    "name": "menu",
+    "label": "菜单",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B008": {
+    "name": "list",
+    "label": "列表",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B009": {
+    "name": "board",
+    "label": "看板",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B010": {
+    "name": "cards",
+    "label": "卡片",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B011": {
+    "name": "panel",
+    "label": "侧栏",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B012": {
+    "name": "tiles",
+    "label": "布局",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B013": {
+    "name": "map",
+    "label": "地图",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B014": {
+    "name": "pin",
+    "label": "位置",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B015": {
+    "name": "locate",
+    "label": "定位",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B016": {
+    "name": "globe",
+    "label": "全球",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B017": {
+    "name": "route",
+    "label": "路线",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B018": {
+    "name": "cursor",
+    "label": "指针",
+    "group": "导航与视图",
+    "family": "base"
+  },
+  "B019": {
+    "name": "left",
+    "label": "向左",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B020": {
+    "name": "right",
+    "label": "向右",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B021": {
+    "name": "up",
+    "label": "向上",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B022": {
+    "name": "down",
+    "label": "向下",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B023": {
+    "name": "back",
+    "label": "后退",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B024": {
+    "name": "forward",
+    "label": "前进",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B025": {
+    "name": "rise",
+    "label": "上移",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B026": {
+    "name": "fall",
+    "label": "下移",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B027": {
+    "name": "diagonal",
+    "label": "跳转",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B028": {
+    "name": "enter",
+    "label": "进入",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B029": {
+    "name": "refresh",
+    "label": "刷新",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B030": {
+    "name": "undo",
+    "label": "撤销",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B031": {
+    "name": "redo",
+    "label": "重做",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B032": {
+    "name": "swap",
+    "label": "切换",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B033": {
+    "name": "sort",
+    "label": "排序",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B034": {
+    "name": "expand",
+    "label": "展开",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B035": {
+    "name": "shrink",
+    "label": "收起",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B036": {
+    "name": "full",
+    "label": "全屏",
+    "group": "方向与移动",
+    "family": "base"
+  },
+  "B037": {
+    "name": "plus",
+    "label": "添加",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B038": {
+    "name": "minus",
+    "label": "减去",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B039": {
+    "name": "close",
+    "label": "关闭",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B040": {
+    "name": "tick",
+    "label": "确认",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B041": {
+    "name": "more",
+    "label": "更多",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B042": {
+    "name": "dots",
+    "label": "选项",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B043": {
+    "name": "edit",
+    "label": "编辑",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B044": {
+    "name": "write",
+    "label": "撰写",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B045": {
+    "name": "copy",
+    "label": "复制",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B046": {
+    "name": "trash",
+    "label": "删除",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B047": {
+    "name": "filter",
+    "label": "筛选",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B048": {
+    "name": "tune",
+    "label": "调节",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B049": {
+    "name": "link",
+    "label": "链接",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B050": {
+    "name": "lock",
+    "label": "锁定",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B051": {
+    "name": "unlock",
+    "label": "解锁",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B052": {
+    "name": "eye",
+    "label": "可见",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B053": {
+    "name": "hidden",
+    "label": "隐藏",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B054": {
+    "name": "check",
+    "label": "选中",
+    "group": "基础操作",
+    "family": "base"
+  },
+  "B055": {
+    "name": "folder",
+    "label": "文件夹",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B056": {
+    "name": "newfolder",
+    "label": "新建文件夹",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B057": {
+    "name": "file",
+    "label": "文件",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B058": {
+    "name": "document",
+    "label": "文稿",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B059": {
+    "name": "book",
+    "label": "书本",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B060": {
+    "name": "archive",
+    "label": "归档",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B061": {
+    "name": "attachment",
+    "label": "附件",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B062": {
+    "name": "clipboard",
+    "label": "剪贴板",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B063": {
+    "name": "cloud",
+    "label": "云端",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B064": {
+    "name": "download",
+    "label": "下载",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B065": {
+    "name": "upload",
+    "label": "上传",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B066": {
+    "name": "share",
+    "label": "分享",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B067": {
+    "name": "export",
+    "label": "导出",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B068": {
+    "name": "save",
+    "label": "保存",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B069": {
+    "name": "box",
+    "label": "方盒",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B070": {
+    "name": "database",
+    "label": "存储",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B071": {
+    "name": "print",
+    "label": "打印",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B072": {
+    "name": "tag",
+    "label": "标签",
+    "group": "文件与传输",
+    "family": "base"
+  },
+  "B073": {
+    "name": "person",
+    "label": "用户",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B074": {
+    "name": "people",
+    "label": "群组",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B075": {
+    "name": "profile",
+    "label": "账户",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B076": {
+    "name": "invite",
+    "label": "添加好友",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B077": {
+    "name": "chat",
+    "label": "消息",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B078": {
+    "name": "mail",
+    "label": "邮件",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B079": {
+    "name": "send",
+    "label": "发送",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B080": {
+    "name": "phone",
+    "label": "电话",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B081": {
+    "name": "bell",
+    "label": "通知",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B082": {
+    "name": "heart",
+    "label": "喜欢",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B083": {
+    "name": "star",
+    "label": "星标",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B084": {
+    "name": "bookmark",
+    "label": "收藏",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B085": {
+    "name": "smile",
+    "label": "表情",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B086": {
+    "name": "flag",
+    "label": "标记",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B087": {
+    "name": "at",
+    "label": "提及",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B088": {
+    "name": "network",
+    "label": "关联",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B089": {
+    "name": "like",
+    "label": "赞",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B090": {
+    "name": "badge",
+    "label": "荣誉",
+    "group": "沟通与协作",
+    "family": "base"
+  },
+  "B091": {
+    "name": "photo",
+    "label": "图片",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B092": {
+    "name": "camera",
+    "label": "相机",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B093": {
+    "name": "video",
+    "label": "摄像",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B094": {
+    "name": "music",
+    "label": "音乐",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B095": {
+    "name": "mic",
+    "label": "麦克风",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B096": {
+    "name": "volume",
+    "label": "声音",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B097": {
+    "name": "mute",
+    "label": "静音",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B098": {
+    "name": "play",
+    "label": "播放",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B099": {
+    "name": "pause",
+    "label": "暂停",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B100": {
+    "name": "next",
+    "label": "下一首",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B101": {
+    "name": "previous",
+    "label": "上一首",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B102": {
+    "name": "headphones",
+    "label": "耳机",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B103": {
+    "name": "wave",
+    "label": "声波",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B104": {
+    "name": "crop",
+    "label": "裁切",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B105": {
+    "name": "pen",
+    "label": "钢笔",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B106": {
+    "name": "palette",
+    "label": "调色",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B107": {
+    "name": "contrast",
+    "label": "对比",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B108": {
+    "name": "type",
+    "label": "文字",
+    "group": "图像与媒体",
+    "family": "base"
+  },
+  "B109": {
+    "name": "monitor",
+    "label": "电脑",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B110": {
+    "name": "tablet",
+    "label": "平板",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B111": {
+    "name": "mobile",
+    "label": "手机",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B112": {
+    "name": "watch",
+    "label": "手表",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B113": {
+    "name": "keyboard",
+    "label": "键盘",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B114": {
+    "name": "wifi",
+    "label": "无线",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B115": {
+    "name": "bluetooth",
+    "label": "蓝牙",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B116": {
+    "name": "battery",
+    "label": "电池",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B117": {
+    "name": "bolt",
+    "label": "闪电",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B118": {
+    "name": "sun",
+    "label": "明亮",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B119": {
+    "name": "moon",
+    "label": "深色",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B120": {
+    "name": "settings",
+    "label": "设置",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B121": {
+    "name": "shield",
+    "label": "安全",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B122": {
+    "name": "fingerprint",
+    "label": "指纹",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B123": {
+    "name": "scan",
+    "label": "扫描",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B124": {
+    "name": "code",
+    "label": "代码",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B125": {
+    "name": "power",
+    "label": "电源",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B126": {
+    "name": "spark",
+    "label": "灵感",
+    "group": "系统与设备",
+    "family": "base"
+  },
+  "B127": {
+    "name": "calendar",
+    "label": "日历",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B128": {
+    "name": "clock",
+    "label": "时钟",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B129": {
+    "name": "timer",
+    "label": "计时",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B130": {
+    "name": "history",
+    "label": "历史",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B131": {
+    "name": "chart",
+    "label": "统计",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B132": {
+    "name": "trend",
+    "label": "趋势",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B133": {
+    "name": "pie",
+    "label": "占比",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B134": {
+    "name": "pulse",
+    "label": "活动",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B135": {
+    "name": "target",
+    "label": "目标",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B136": {
+    "name": "add",
+    "label": "新增",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B137": {
+    "name": "success",
+    "label": "成功",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B138": {
+    "name": "failure",
+    "label": "失败",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B139": {
+    "name": "info",
+    "label": "提示",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B140": {
+    "name": "warning",
+    "label": "警告",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B141": {
+    "name": "help",
+    "label": "帮助",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B142": {
+    "name": "stop",
+    "label": "停止",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B143": {
+    "name": "ban",
+    "label": "禁止",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B144": {
+    "name": "loading",
+    "label": "加载",
+    "group": "时间与状态",
+    "family": "base"
+  },
+  "B145": {
+    "name": "scene",
+    "label": "场景",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B146": {
+    "name": "move",
+    "label": "移动",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B147": {
+    "name": "rotate",
+    "label": "旋转",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B148": {
+    "name": "scale",
+    "label": "缩放",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B149": {
+    "name": "pivot",
+    "label": "轴向",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B150": {
+    "name": "gridplane",
+    "label": "网格",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B151": {
+    "name": "hierarchy",
+    "label": "层级",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B152": {
+    "name": "prefab",
+    "label": "预制件",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B153": {
+    "name": "material",
+    "label": "材质",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B154": {
+    "name": "wand",
+    "label": "辅助",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B155": {
+    "name": "lamp",
+    "label": "灯光",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B156": {
+    "name": "terrain",
+    "label": "地形",
+    "group": "场景与制作",
+    "family": "base"
+  },
+  "B157": {
+    "name": "terminal",
+    "label": "终端",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B158": {
+    "name": "branch",
+    "label": "分支",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B159": {
+    "name": "test",
+    "label": "测试",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B160": {
+    "name": "hammer",
+    "label": "构建",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B161": {
+    "name": "puzzle",
+    "label": "扩展",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B162": {
+    "name": "console",
+    "label": "控制台",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B163": {
+    "name": "server",
+    "label": "服务器",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B164": {
+    "name": "chip",
+    "label": "处理器",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B165": {
+    "name": "disk",
+    "label": "磁盘",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B166": {
+    "name": "monitorline",
+    "label": "监控",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B167": {
+    "name": "focus",
+    "label": "聚焦",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B168": {
+    "name": "compare",
+    "label": "对照",
+    "group": "工具与诊断",
+    "family": "base"
+  },
+  "B169": {
+    "name": "bookopen",
+    "label": "书稿",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B170": {
+    "name": "note",
+    "label": "笔记",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B171": {
+    "name": "quote",
+    "label": "引用",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B172": {
+    "name": "chapter",
+    "label": "目录",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B173": {
+    "name": "font",
+    "label": "字号",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B174": {
+    "name": "feather",
+    "label": "灵感笔",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B175": {
+    "name": "pinboard",
+    "label": "固定",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B176": {
+    "name": "timerange",
+    "label": "周期",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B177": {
+    "name": "fact",
+    "label": "资料卡",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B178": {
+    "name": "label",
+    "label": "批注",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B179": {
+    "name": "mark",
+    "label": "校对",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "B180": {
+    "name": "lightbeam",
+    "label": "光路",
+    "group": "创作与阅读",
+    "family": "base"
+  },
+  "F01": {
+    "name": "orbit",
+    "label": "环绕视角",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F02": {
+    "name": "pan-view",
+    "label": "平移视图",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F03": {
+    "name": "dolly",
+    "label": "推拉视角",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F04": {
+    "name": "frame-all",
+    "label": "显示全部",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F05": {
+    "name": "frame-object",
+    "label": "聚焦对象",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F06": {
+    "name": "orthographic",
+    "label": "正交视图",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F07": {
+    "name": "perspective",
+    "label": "透视视图",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F08": {
+    "name": "four-views",
+    "label": "四视图",
+    "group": "视口导航",
+    "family": "forge"
+  },
+  "F09": {
+    "name": "translate-axis",
+    "label": "轴向移动",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F10": {
+    "name": "rotate-object",
+    "label": "旋转对象",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F11": {
+    "name": "scale-uniform",
+    "label": "等比缩放",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F12": {
+    "name": "pivot-origin",
+    "label": "编辑枢轴",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F13": {
+    "name": "space-local",
+    "label": "局部坐标",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F14": {
+    "name": "space-world",
+    "label": "世界坐标",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F15": {
+    "name": "snap-vertex",
+    "label": "顶点吸附",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F16": {
+    "name": "snap-grid",
+    "label": "网格吸附",
+    "group": "变换与吸附",
+    "family": "forge"
+  },
+  "F17": {
+    "name": "new-entity",
+    "label": "新建对象",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F18": {
+    "name": "group-objects",
+    "label": "对象编组",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F19": {
+    "name": "set-parent",
+    "label": "设为父级",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F20": {
+    "name": "unlink-parent",
+    "label": "解除父级",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F21": {
+    "name": "prefab-instance",
+    "label": "预制件实例",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F22": {
+    "name": "apply-prefab",
+    "label": "应用覆盖",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F23": {
+    "name": "revert-prefab",
+    "label": "还原预制件",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F24": {
+    "name": "isolate",
+    "label": "隔离查看",
+    "group": "场景与对象",
+    "family": "forge"
+  },
+  "F25": {
+    "name": "vertex",
+    "label": "顶点模式",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F26": {
+    "name": "edge",
+    "label": "边线模式",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F27": {
+    "name": "face",
+    "label": "面模式",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F28": {
+    "name": "wireframe",
+    "label": "线框模式",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F29": {
+    "name": "extrude",
+    "label": "挤出面",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F30": {
+    "name": "bevel",
+    "label": "倒角",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F31": {
+    "name": "loop-cut",
+    "label": "环切",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F32": {
+    "name": "normals",
+    "label": "显示法线",
+    "group": "网格编辑",
+    "family": "forge"
+  },
+  "F33": {
+    "name": "directional",
+    "label": "平行光",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F34": {
+    "name": "point-light",
+    "label": "点光源",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F35": {
+    "name": "spot",
+    "label": "聚光灯",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F36": {
+    "name": "area",
+    "label": "面光源",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F37": {
+    "name": "scene-camera",
+    "label": "场景相机",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F38": {
+    "name": "cast-shadow",
+    "label": "投射阴影",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F39": {
+    "name": "skybox",
+    "label": "天空盒",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F40": {
+    "name": "bake-light",
+    "label": "烘焙光照",
+    "group": "灯光与相机",
+    "family": "forge"
+  },
+  "F41": {
+    "name": "shader",
+    "label": "着色器",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F42": {
+    "name": "texture-map",
+    "label": "纹理贴图",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F43": {
+    "name": "metallic",
+    "label": "金属度",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F44": {
+    "name": "roughness",
+    "label": "粗糙度",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F45": {
+    "name": "rigid-body",
+    "label": "刚体",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F46": {
+    "name": "box-collider",
+    "label": "盒碰撞体",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F47": {
+    "name": "sphere-collider",
+    "label": "球碰撞体",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F48": {
+    "name": "trigger-zone",
+    "label": "触发区",
+    "group": "材质与物理",
+    "family": "forge"
+  },
+  "F49": {
+    "name": "skeleton",
+    "label": "骨骼绑定",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F50": {
+    "name": "keyframe-add",
+    "label": "插入关键帧",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F51": {
+    "name": "curve-editor",
+    "label": "曲线编辑",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F52": {
+    "name": "timeline",
+    "label": "时间轴",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F53": {
+    "name": "state-machine",
+    "label": "状态机",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F54": {
+    "name": "script-attach",
+    "label": "挂载脚本",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F55": {
+    "name": "script-diff",
+    "label": "代码差异",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F56": {
+    "name": "breakpoint",
+    "label": "断点",
+    "group": "动画与脚本",
+    "family": "forge"
+  },
+  "F57": {
+    "name": "play-scene",
+    "label": "运行场景",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F58": {
+    "name": "step-frame",
+    "label": "单帧步进",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F59": {
+    "name": "stop-scene",
+    "label": "停止运行",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F60": {
+    "name": "console-log",
+    "label": "运行日志",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F61": {
+    "name": "profiler",
+    "label": "性能分析",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F62": {
+    "name": "test-suite",
+    "label": "运行测试",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F63": {
+    "name": "build-target",
+    "label": "构建目标",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "F64": {
+    "name": "deploy",
+    "label": "发布版本",
+    "group": "调试与构建",
+    "family": "forge"
+  },
+  "I01": {
+    "name": "prompt",
+    "label": "创作描述",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I02": {
+    "name": "reference",
+    "label": "参考图",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I03": {
+    "name": "variations",
+    "label": "生成变体",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I04": {
+    "name": "seed-lock",
+    "label": "锁定种子",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I05": {
+    "name": "blend-refs",
+    "label": "融合参考",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I06": {
+    "name": "workflow",
+    "label": "创作编排",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I07": {
+    "name": "regenerate",
+    "label": "再生成",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I08": {
+    "name": "task-cost",
+    "label": "任务费用",
+    "group": "创作编排",
+    "family": "image"
+  },
+  "I09": {
+    "name": "new-layer",
+    "label": "新建图层",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I10": {
+    "name": "layer-group",
+    "label": "图层分组",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I11": {
+    "name": "duplicate-layer",
+    "label": "复制图层",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I12": {
+    "name": "merge-down",
+    "label": "向下合并",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I13": {
+    "name": "flatten",
+    "label": "拼合图层",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I14": {
+    "name": "clipping-mask",
+    "label": "剪贴蒙版",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I15": {
+    "name": "blend-mode",
+    "label": "混合模式",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I16": {
+    "name": "lock-alpha",
+    "label": "锁定透明",
+    "group": "图层管理",
+    "family": "image"
+  },
+  "I17": {
+    "name": "rect-select",
+    "label": "矩形选区",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I18": {
+    "name": "ellipse",
+    "label": "椭圆选区",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I19": {
+    "name": "lasso",
+    "label": "自由套索",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I20": {
+    "name": "polygon-lasso",
+    "label": "多边形套索",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I21": {
+    "name": "magic-wand",
+    "label": "魔棒",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I22": {
+    "name": "select-subject",
+    "label": "选择主体",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I23": {
+    "name": "invert-selection",
+    "label": "反选",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I24": {
+    "name": "feather",
+    "label": "选区羽化",
+    "group": "选区工具",
+    "family": "image"
+  },
+  "I25": {
+    "name": "layer-mask",
+    "label": "图层蒙版",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I26": {
+    "name": "mask-add",
+    "label": "添加蒙版",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I27": {
+    "name": "mask-subtract",
+    "label": "减去蒙版",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I28": {
+    "name": "mask-intersect",
+    "label": "蒙版相交",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I29": {
+    "name": "linear-mask",
+    "label": "线性渐变",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I30": {
+    "name": "radial-mask",
+    "label": "径向渐变",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I31": {
+    "name": "mask-brush",
+    "label": "画笔蒙版",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I32": {
+    "name": "mask-overlay",
+    "label": "显示蒙版",
+    "group": "局部蒙版",
+    "family": "image"
+  },
+  "I33": {
+    "name": "crop-ratio",
+    "label": "比例裁切",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I34": {
+    "name": "straighten",
+    "label": "拉直校正",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I35": {
+    "name": "warp",
+    "label": "透视校正",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I36": {
+    "name": "eyedropper",
+    "label": "吸管取色",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I37": {
+    "name": "heal",
+    "label": "污点修复",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I38": {
+    "name": "stamp",
+    "label": "仿制图章",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I39": {
+    "name": "eraser",
+    "label": "橡皮擦",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I40": {
+    "name": "outpaint",
+    "label": "智能扩图",
+    "group": "修图与几何",
+    "family": "image"
+  },
+  "I41": {
+    "name": "histogram",
+    "label": "直方图",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I42": {
+    "name": "tone-curve",
+    "label": "色调曲线",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I43": {
+    "name": "levels",
+    "label": "色阶",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I44": {
+    "name": "exposure",
+    "label": "曝光补偿",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I45": {
+    "name": "highlights",
+    "label": "高光",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I46": {
+    "name": "shadows",
+    "label": "阴影",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I47": {
+    "name": "temperature",
+    "label": "色温",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I48": {
+    "name": "hsl",
+    "label": "HSL 调色",
+    "group": "光线与色彩",
+    "family": "image"
+  },
+  "I49": {
+    "name": "side-compare",
+    "label": "并排对比",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I50": {
+    "name": "overlay-compare",
+    "label": "叠加对比",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I51": {
+    "name": "wipe-compare",
+    "label": "滑动分屏",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I52": {
+    "name": "sync-zoom",
+    "label": "同步缩放",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I53": {
+    "name": "original",
+    "label": "查看原片",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I54": {
+    "name": "rank",
+    "label": "候选评分",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I55": {
+    "name": "quality-check",
+    "label": "画面检查",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I56": {
+    "name": "accept",
+    "label": "确认采纳",
+    "group": "比较与复核",
+    "family": "image"
+  },
+  "I57": {
+    "name": "history-round",
+    "label": "创作轮次",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I58": {
+    "name": "job-queue",
+    "label": "任务队列",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I59": {
+    "name": "resize",
+    "label": "输出尺寸",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I60": {
+    "name": "color-profile",
+    "label": "色彩空间",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I61": {
+    "name": "metadata",
+    "label": "元数据",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I62": {
+    "name": "watermark",
+    "label": "水印",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I63": {
+    "name": "batch-export",
+    "label": "批量导出",
+    "group": "任务与交付",
+    "family": "image"
+  },
+  "I64": {
+    "name": "delivery-box",
+    "label": "打包交付",
+    "group": "任务与交付",
+    "family": "image"
+  }
+}

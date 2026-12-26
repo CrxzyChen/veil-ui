@@ -1,0 +1,4626 @@
+{
+  "SurfacesLight01": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 常驻侧栏",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "SurfacesLight02": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 正文面板",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "SurfacesLight03": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 浮动工具",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "SurfacesLight04": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 对话框",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "SurfacesDark01": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 常驻侧栏",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "SurfacesDark02": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 正文面板",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "SurfacesDark03": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 浮动工具",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "SurfacesDark04": {
+    "chapter": "半透明材质与层级",
+    "title": "材质示例 · 对话框",
+    "w": 277,
+    "h": 169,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "ButtonsLight01": {
+    "chapter": "按钮",
+    "title": "主按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight02": {
+    "chapter": "按钮",
+    "title": "主按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight03": {
+    "chapter": "按钮",
+    "title": "主按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight04": {
+    "chapter": "按钮",
+    "title": "主按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight05": {
+    "chapter": "按钮",
+    "title": "主按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight06": {
+    "chapter": "按钮",
+    "title": "主按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight07": {
+    "chapter": "按钮",
+    "title": "主按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight08": {
+    "chapter": "按钮",
+    "title": "次按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight09": {
+    "chapter": "按钮",
+    "title": "次按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight10": {
+    "chapter": "按钮",
+    "title": "次按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight11": {
+    "chapter": "按钮",
+    "title": "次按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight12": {
+    "chapter": "按钮",
+    "title": "次按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight13": {
+    "chapter": "按钮",
+    "title": "次按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight14": {
+    "chapter": "按钮",
+    "title": "次按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight15": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight16": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight17": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight18": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight19": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight20": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight21": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight22": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight23": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight24": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight25": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight26": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight27": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight28": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight29": {
+    "chapter": "按钮",
+    "title": "危险操作 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight30": {
+    "chapter": "按钮",
+    "title": "危险操作 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight31": {
+    "chapter": "按钮",
+    "title": "危险操作 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight32": {
+    "chapter": "按钮",
+    "title": "危险操作 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight33": {
+    "chapter": "按钮",
+    "title": "危险操作 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight34": {
+    "chapter": "按钮",
+    "title": "危险操作 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight35": {
+    "chapter": "按钮",
+    "title": "危险操作 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight36": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 默认",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight37": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 悬停",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight38": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 按下",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight39": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 键盘焦点",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight40": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 加载中",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight41": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 禁用",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight42": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 成功",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "ButtonsLight43": {
+    "chapter": "按钮",
+    "title": "PC 紧凑 · 新建",
+    "w": 106,
+    "h": 32,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight44": {
+    "chapter": "按钮",
+    "title": "PC 紧凑 · 取消",
+    "w": 88,
+    "h": 32,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight45": {
+    "chapter": "按钮",
+    "title": "PC 标准 · 新建",
+    "w": 116,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight46": {
+    "chapter": "按钮",
+    "title": "PC 标准 · 取消",
+    "w": 98,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight47": {
+    "chapter": "按钮",
+    "title": "Pad · 新建",
+    "w": 128,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight48": {
+    "chapter": "按钮",
+    "title": "Pad · 取消",
+    "w": 110,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight49": {
+    "chapter": "按钮",
+    "title": "手机 · 新建",
+    "w": 138,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsLight50": {
+    "chapter": "按钮",
+    "title": "手机 · 取消",
+    "w": 120,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ButtonsDark01": {
+    "chapter": "按钮",
+    "title": "主按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark02": {
+    "chapter": "按钮",
+    "title": "主按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark03": {
+    "chapter": "按钮",
+    "title": "主按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark04": {
+    "chapter": "按钮",
+    "title": "主按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark05": {
+    "chapter": "按钮",
+    "title": "主按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark06": {
+    "chapter": "按钮",
+    "title": "主按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark07": {
+    "chapter": "按钮",
+    "title": "主按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark08": {
+    "chapter": "按钮",
+    "title": "次按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark09": {
+    "chapter": "按钮",
+    "title": "次按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark10": {
+    "chapter": "按钮",
+    "title": "次按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark11": {
+    "chapter": "按钮",
+    "title": "次按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark12": {
+    "chapter": "按钮",
+    "title": "次按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark13": {
+    "chapter": "按钮",
+    "title": "次按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark14": {
+    "chapter": "按钮",
+    "title": "次按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark15": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark16": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark17": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark18": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark19": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark20": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark21": {
+    "chapter": "按钮",
+    "title": "轻按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark22": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark23": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark24": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark25": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark26": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark27": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark28": {
+    "chapter": "按钮",
+    "title": "文字按钮 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark29": {
+    "chapter": "按钮",
+    "title": "危险操作 · 默认",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark30": {
+    "chapter": "按钮",
+    "title": "危险操作 · 悬停",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark31": {
+    "chapter": "按钮",
+    "title": "危险操作 · 按下",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark32": {
+    "chapter": "按钮",
+    "title": "危险操作 · 键盘焦点",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark33": {
+    "chapter": "按钮",
+    "title": "危险操作 · 加载中",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark34": {
+    "chapter": "按钮",
+    "title": "危险操作 · 禁用",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark35": {
+    "chapter": "按钮",
+    "title": "危险操作 · 成功",
+    "w": 128,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark36": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 默认",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark37": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 悬停",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark38": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 按下",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark39": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 键盘焦点",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark40": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 加载中",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark41": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 禁用",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark42": {
+    "chapter": "按钮",
+    "title": "图标按钮 · 成功",
+    "w": 38,
+    "h": 38,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "ButtonsDark43": {
+    "chapter": "按钮",
+    "title": "PC 紧凑 · 新建",
+    "w": 106,
+    "h": 32,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark44": {
+    "chapter": "按钮",
+    "title": "PC 紧凑 · 取消",
+    "w": 88,
+    "h": 32,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark45": {
+    "chapter": "按钮",
+    "title": "PC 标准 · 新建",
+    "w": 116,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark46": {
+    "chapter": "按钮",
+    "title": "PC 标准 · 取消",
+    "w": 98,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark47": {
+    "chapter": "按钮",
+    "title": "Pad · 新建",
+    "w": 128,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark48": {
+    "chapter": "按钮",
+    "title": "Pad · 取消",
+    "w": 110,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark49": {
+    "chapter": "按钮",
+    "title": "手机 · 新建",
+    "w": 138,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ButtonsDark50": {
+    "chapter": "按钮",
+    "title": "手机 · 取消",
+    "w": 120,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsLight01": {
+    "chapter": "输入框",
+    "title": "单行 · 默认",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight02": {
+    "chapter": "输入框",
+    "title": "单行 · 悬停",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight03": {
+    "chapter": "输入框",
+    "title": "单行 · 聚焦",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight04": {
+    "chapter": "输入框",
+    "title": "单行 · 输入中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight05": {
+    "chapter": "输入框",
+    "title": "单行 · 已填写",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight06": {
+    "chapter": "输入框",
+    "title": "单行 · 文字选中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight07": {
+    "chapter": "输入框",
+    "title": "单行 · 校验中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight08": {
+    "chapter": "输入框",
+    "title": "单行 · 校验通过",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight09": {
+    "chapter": "输入框",
+    "title": "单行 · 警告",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight10": {
+    "chapter": "输入框",
+    "title": "单行 · 校验失败",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight11": {
+    "chapter": "输入框",
+    "title": "单行 · 只读",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight12": {
+    "chapter": "输入框",
+    "title": "单行 · 禁用",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight13": {
+    "chapter": "输入框",
+    "title": "PC  ·  38 高 · 场景名",
+    "w": 444,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight14": {
+    "chapter": "输入框",
+    "title": "Pad  ·  44 高 · 场景名",
+    "w": 444,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsLight15": {
+    "chapter": "输入框",
+    "title": "手机  ·  48 高 · 场景名",
+    "w": 444,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FieldsDark01": {
+    "chapter": "输入框",
+    "title": "单行 · 默认",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark02": {
+    "chapter": "输入框",
+    "title": "单行 · 悬停",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark03": {
+    "chapter": "输入框",
+    "title": "单行 · 聚焦",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark04": {
+    "chapter": "输入框",
+    "title": "单行 · 输入中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark05": {
+    "chapter": "输入框",
+    "title": "单行 · 已填写",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark06": {
+    "chapter": "输入框",
+    "title": "单行 · 文字选中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark07": {
+    "chapter": "输入框",
+    "title": "单行 · 校验中",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark08": {
+    "chapter": "输入框",
+    "title": "单行 · 校验通过",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark09": {
+    "chapter": "输入框",
+    "title": "单行 · 警告",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark10": {
+    "chapter": "输入框",
+    "title": "单行 · 校验失败",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark11": {
+    "chapter": "输入框",
+    "title": "单行 · 只读",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark12": {
+    "chapter": "输入框",
+    "title": "单行 · 禁用",
+    "w": 323,
+    "h": 74,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark13": {
+    "chapter": "输入框",
+    "title": "PC  ·  38 高 · 场景名",
+    "w": 444,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark14": {
+    "chapter": "输入框",
+    "title": "Pad  ·  44 高 · 场景名",
+    "w": 444,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FieldsDark15": {
+    "chapter": "输入框",
+    "title": "手机  ·  48 高 · 场景名",
+    "w": 444,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchLight01": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 默认",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight02": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 输入中",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight03": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 检索中",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight04": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 无结果",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight05": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 网络异常",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight06": {
+    "chapter": "搜索与多行输入",
+    "title": "密钥 · 已隐藏",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight07": {
+    "chapter": "搜索与多行输入",
+    "title": "密钥 · 按下显示",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight08": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 空白",
+    "w": 679,
+    "h": 125,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight09": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 编辑中",
+    "w": 679,
+    "h": 125,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchLight10": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 提交失败",
+    "w": 679,
+    "h": 161,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "SearchDark01": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 默认",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark02": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 输入中",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark03": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 检索中",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark04": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 无结果",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark05": {
+    "chapter": "搜索与多行输入",
+    "title": "搜索 · 网络异常",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark06": {
+    "chapter": "搜索与多行输入",
+    "title": "密钥 · 已隐藏",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark07": {
+    "chapter": "搜索与多行输入",
+    "title": "密钥 · 按下显示",
+    "w": 518,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark08": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 空白",
+    "w": 679,
+    "h": 125,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark09": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 编辑中",
+    "w": 679,
+    "h": 125,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "SearchDark10": {
+    "chapter": "搜索与多行输入",
+    "title": "多行 · 提交失败",
+    "w": 679,
+    "h": 161,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownLight01": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 默认",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight02": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 悬停",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight03": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 键盘焦点",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight04": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 展开",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight05": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 已选择",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight06": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 禁用",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DropdownLight07": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 单选 · 即时生效",
+    "w": 440,
+    "h": 302,
+    "pad": 22,
+    "theme": "浅色"
+  },
+  "DropdownLight08": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 多选 · 批量确认",
+    "w": 440,
+    "h": 343,
+    "pad": 22,
+    "theme": "浅色"
+  },
+  "DropdownLight09": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 搜索 · 空结果",
+    "w": 440,
+    "h": 271,
+    "pad": 22,
+    "theme": "浅色"
+  },
+  "DropdownDark01": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 默认",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark02": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 悬停",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark03": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 键盘焦点",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark04": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 展开",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark05": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 已选择",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark06": {
+    "chapter": "下拉菜单",
+    "title": "触发器 · 禁用",
+    "w": 210,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DropdownDark07": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 单选 · 即时生效",
+    "w": 440,
+    "h": 302,
+    "pad": 22,
+    "theme": "深色"
+  },
+  "DropdownDark08": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 多选 · 批量确认",
+    "w": 440,
+    "h": 343,
+    "pad": 22,
+    "theme": "深色"
+  },
+  "DropdownDark09": {
+    "chapter": "下拉菜单",
+    "title": "下拉 · 搜索 · 空结果",
+    "w": 440,
+    "h": 271,
+    "pad": 22,
+    "theme": "深色"
+  },
+  "MenusLight01": {
+    "chapter": "命令菜单与浮窗",
+    "title": "命令 · 级联菜单",
+    "w": 724,
+    "h": 357,
+    "pad": 20,
+    "theme": "浅色"
+  },
+  "MenusLight02": {
+    "chapter": "命令菜单与浮窗",
+    "title": "提示 · 快捷键",
+    "w": 183,
+    "h": 108,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "MenusLight03": {
+    "chapter": "命令菜单与浮窗",
+    "title": "浮窗 · 命令搜索",
+    "w": 590,
+    "h": 320,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "MenusLight04": {
+    "chapter": "命令菜单与浮窗",
+    "title": "浮窗 · 吸附设置",
+    "w": 589,
+    "h": 166,
+    "pad": 20,
+    "theme": "浅色"
+  },
+  "MenusDark01": {
+    "chapter": "命令菜单与浮窗",
+    "title": "命令 · 级联菜单",
+    "w": 724,
+    "h": 357,
+    "pad": 20,
+    "theme": "深色"
+  },
+  "MenusDark02": {
+    "chapter": "命令菜单与浮窗",
+    "title": "提示 · 快捷键",
+    "w": 183,
+    "h": 108,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "MenusDark03": {
+    "chapter": "命令菜单与浮窗",
+    "title": "浮窗 · 命令搜索",
+    "w": 590,
+    "h": 320,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "MenusDark04": {
+    "chapter": "命令菜单与浮窗",
+    "title": "浮窗 · 吸附设置",
+    "w": 589,
+    "h": 166,
+    "pad": 20,
+    "theme": "深色"
+  },
+  "ChoiceLight01": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight02": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight03": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight04": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight05": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight06": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight07": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight08": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight09": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight10": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight11": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight12": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight13": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight14": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight15": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight16": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight17": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight18": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight19": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight20": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight21": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight22": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight23": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight24": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight25": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 部分选中",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight26": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 单项切换",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceLight27": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 开关与保存",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ChoiceDark01": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark02": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark03": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark04": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark05": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark06": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark07": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark08": {
+    "chapter": "单选、复选与开关",
+    "title": "复选框 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark09": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark10": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark11": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark12": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark13": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark14": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark15": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark16": {
+    "chapter": "单选、复选与开关",
+    "title": "单选框 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark17": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 默认",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark18": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 悬停",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark19": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 按下",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark20": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark21": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 已选",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark22": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 选中焦点",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark23": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark24": {
+    "chapter": "单选、复选与开关",
+    "title": "开关 · 已选禁用",
+    "w": 54,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark25": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 部分选中",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark26": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 单项切换",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ChoiceDark27": {
+    "chapter": "单选、复选与开关",
+    "title": "设置 · 开关与保存",
+    "w": 424,
+    "h": 202,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersLight01": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 默认",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight02": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 悬停",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight03": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 键盘焦点",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight04": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 拖动中",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight05": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 到达上限",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight06": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 禁用",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight07": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 最小值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight08": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 中间值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight09": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 最大值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight10": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "色板 · 基础色",
+    "w": 687,
+    "h": 424,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersLight11": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "色值 · 格式错误",
+    "w": 335,
+    "h": 75,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ParametersDark01": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 默认",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark02": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 悬停",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark03": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 键盘焦点",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark04": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 拖动中",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark05": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 到达上限",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark06": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "滑杆 · 禁用",
+    "w": 517,
+    "h": 40,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark07": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 最小值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark08": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 中间值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark09": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "步进 · 最大值",
+    "w": 193,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark10": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "色板 · 基础色",
+    "w": 687,
+    "h": 424,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ParametersDark11": {
+    "chapter": "滑杆、步进与颜色",
+    "title": "色值 · 格式错误",
+    "w": 335,
+    "h": 75,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DialogsLight01": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 保存确认",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "浅色"
+  },
+  "DialogsLight02": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 危险操作",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "浅色"
+  },
+  "DialogsLight03": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 表单编辑",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "浅色"
+  },
+  "DialogsLight04": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 失败与重试",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "浅色"
+  },
+  "DialogsDark01": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 保存确认",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "深色"
+  },
+  "DialogsDark02": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 危险操作",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "深色"
+  },
+  "DialogsDark03": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 表单编辑",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "深色"
+  },
+  "DialogsDark04": {
+    "chapter": "弹窗与对话框",
+    "title": "弹窗 · 失败与重试",
+    "w": 522,
+    "h": 238,
+    "pad": 25,
+    "theme": "深色"
+  },
+  "SheetsLight01": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 收起",
+    "w": 392,
+    "h": 163,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "SheetsLight02": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 半屏",
+    "w": 392,
+    "h": 349,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "SheetsLight03": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 全展开",
+    "w": 392,
+    "h": 608,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "SheetsLight04": {
+    "chapter": "底部面板与侧栏",
+    "title": "侧栏 · 图层属性",
+    "w": 392,
+    "h": 608,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "SheetsDark01": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 收起",
+    "w": 392,
+    "h": 163,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "SheetsDark02": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 半屏",
+    "w": 392,
+    "h": 349,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "SheetsDark03": {
+    "chapter": "底部面板与侧栏",
+    "title": "底部面板 · 全展开",
+    "w": 392,
+    "h": 608,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "SheetsDark04": {
+    "chapter": "底部面板与侧栏",
+    "title": "侧栏 · 图层属性",
+    "w": 392,
+    "h": 608,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "NoticesLight01": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 提示",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight02": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 提示",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "浅色"
+  },
+  "NoticesLight03": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 成功",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight04": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 成功",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "浅色"
+  },
+  "NoticesLight05": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 警告",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight06": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 警告",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "浅色"
+  },
+  "NoticesLight07": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 错误",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight08": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 错误",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "浅色"
+  },
+  "NoticesLight09": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 待复核",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight10": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已完成",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight11": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 待核对",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight12": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 同步失败",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight13": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已暂停",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight14": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已归档",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "NoticesLight15": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 可撤销",
+    "w": 529,
+    "h": 68,
+    "pad": 19,
+    "theme": "浅色"
+  },
+  "NoticesDark01": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 提示",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark02": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 提示",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "深色"
+  },
+  "NoticesDark03": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 成功",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark04": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 成功",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "深色"
+  },
+  "NoticesDark05": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 警告",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark06": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 警告",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "深色"
+  },
+  "NoticesDark07": {
+    "chapter": "消息、横幅与标记",
+    "title": "横幅 · 错误",
+    "w": 811,
+    "h": 98,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark08": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 错误",
+    "w": 529,
+    "h": 73,
+    "pad": 19,
+    "theme": "深色"
+  },
+  "NoticesDark09": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 待复核",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark10": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已完成",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark11": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 待核对",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark12": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 同步失败",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark13": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已暂停",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark14": {
+    "chapter": "消息、横幅与标记",
+    "title": "状态标签 · 已归档",
+    "w": 112,
+    "h": 36,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "NoticesDark15": {
+    "chapter": "消息、横幅与标记",
+    "title": "消息 · 可撤销",
+    "w": 529,
+    "h": 68,
+    "pad": 19,
+    "theme": "深色"
+  },
+  "ProgressLight01": {
+    "chapter": "加载、空白与恢复",
+    "title": "弹窗 · 进行中",
+    "w": 522,
+    "h": 238,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "ProgressLight02": {
+    "chapter": "加载、空白与恢复",
+    "title": "弹窗 · 成功",
+    "w": 522,
+    "h": 238,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "ProgressLight03": {
+    "chapter": "加载、空白与恢复",
+    "title": "加载 · 骨架屏",
+    "w": 194,
+    "h": 241,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ProgressLight04": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 首次使用",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ProgressLight05": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 无匹配内容",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ProgressLight06": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 部分失败",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ProgressDark01": {
+    "chapter": "加载、空白与恢复",
+    "title": "弹窗 · 进行中",
+    "w": 522,
+    "h": 238,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "ProgressDark02": {
+    "chapter": "加载、空白与恢复",
+    "title": "弹窗 · 成功",
+    "w": 522,
+    "h": 238,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "ProgressDark03": {
+    "chapter": "加载、空白与恢复",
+    "title": "加载 · 骨架屏",
+    "w": 194,
+    "h": 241,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ProgressDark04": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 首次使用",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ProgressDark05": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 无匹配内容",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ProgressDark06": {
+    "chapter": "加载、空白与恢复",
+    "title": "内容区 · 部分失败",
+    "w": 434,
+    "h": 237,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsLight01": {
+    "chapter": "导航、标签页与分页",
+    "title": "面包屑 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight02": {
+    "chapter": "导航、标签页与分页",
+    "title": "分段视图 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight03": {
+    "chapter": "导航、标签页与分页",
+    "title": "工具页签 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight04": {
+    "chapter": "导航、标签页与分页",
+    "title": "文件标签 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight05": {
+    "chapter": "导航、标签页与分页",
+    "title": "分页 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight06": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 默认",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight07": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 选中",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight08": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 悬停",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight09": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 键盘焦点",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight10": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 禁用",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "TabsLight11": {
+    "chapter": "导航、标签页与分页",
+    "title": "导航 · 图标栏",
+    "w": 553,
+    "h": 67,
+    "pad": 16,
+    "theme": "浅色"
+  },
+  "TabsDark01": {
+    "chapter": "导航、标签页与分页",
+    "title": "面包屑 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark02": {
+    "chapter": "导航、标签页与分页",
+    "title": "分段视图 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark03": {
+    "chapter": "导航、标签页与分页",
+    "title": "工具页签 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark04": {
+    "chapter": "导航、标签页与分页",
+    "title": "文件标签 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark05": {
+    "chapter": "导航、标签页与分页",
+    "title": "分页 · 完整导航",
+    "w": 757,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark06": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 默认",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark07": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 选中",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark08": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 悬停",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark09": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 键盘焦点",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark10": {
+    "chapter": "导航、标签页与分页",
+    "title": "侧栏 · 禁用",
+    "w": 429,
+    "h": 45,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "TabsDark11": {
+    "chapter": "导航、标签页与分页",
+    "title": "导航 · 图标栏",
+    "w": 553,
+    "h": 67,
+    "pad": 16,
+    "theme": "深色"
+  },
+  "ToolsLight01": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 对象变换",
+    "w": 453,
+    "h": 52,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "ToolsLight02": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 局部编辑",
+    "w": 530,
+    "h": 52,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "ToolsLight03": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 运行与调试",
+    "w": 267,
+    "h": 52,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "ToolsLight04": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 撤销与重做",
+    "w": 142,
+    "h": 52,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "ToolsLight05": {
+    "chapter": "专业工具与检查器",
+    "title": "Pad · 底部工具栏",
+    "w": 754,
+    "h": 62,
+    "pad": 22,
+    "theme": "浅色"
+  },
+  "ToolsLight06": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 对象变换",
+    "w": 584,
+    "h": 257,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ToolsLight07": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 材质组",
+    "w": 584,
+    "h": 243,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ToolsLight08": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 折叠分组",
+    "w": 583,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "ToolsDark01": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 对象变换",
+    "w": 453,
+    "h": 52,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "ToolsDark02": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 局部编辑",
+    "w": 530,
+    "h": 52,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "ToolsDark03": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 运行与调试",
+    "w": 267,
+    "h": 52,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "ToolsDark04": {
+    "chapter": "专业工具与检查器",
+    "title": "悬浮工具条 · 撤销与重做",
+    "w": 142,
+    "h": 52,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "ToolsDark05": {
+    "chapter": "专业工具与检查器",
+    "title": "Pad · 底部工具栏",
+    "w": 754,
+    "h": 62,
+    "pad": 22,
+    "theme": "深色"
+  },
+  "ToolsDark06": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 对象变换",
+    "w": 584,
+    "h": 257,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ToolsDark07": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 材质组",
+    "w": 584,
+    "h": 243,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "ToolsDark08": {
+    "chapter": "专业工具与检查器",
+    "title": "检查器 · 折叠分组",
+    "w": 583,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataLight01": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 展开",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight02": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 子节点",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight03": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 选中",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight04": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 悬停",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight05": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 锁定",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight06": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 收起",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight07": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 拖动中",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight08": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 插入点",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight09": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 隐藏",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight10": {
+    "chapter": "树形列表与数据表",
+    "title": "表头 · 排序与部分选择",
+    "w": 782,
+    "h": 49,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight11": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 异常选中",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight12": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 缺失悬停",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight13": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 时钟待核对",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight14": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 采样过期",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight15": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 正常",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight16": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 正常高内存",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DataLight17": {
+    "chapter": "树形列表与数据表",
+    "title": "批量操作 · 已选一项",
+    "w": 785,
+    "h": 86,
+    "pad": 20,
+    "theme": "浅色"
+  },
+  "DataDark01": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 展开",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark02": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 子节点",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark03": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 选中",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark04": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 悬停",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark05": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 锁定",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark06": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 收起",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark07": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 拖动中",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark08": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 插入点",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark09": {
+    "chapter": "树形列表与数据表",
+    "title": "树节点 · 隐藏",
+    "w": 456,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark10": {
+    "chapter": "树形列表与数据表",
+    "title": "表头 · 排序与部分选择",
+    "w": 782,
+    "h": 49,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark11": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 异常选中",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark12": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 缺失悬停",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark13": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 时钟待核对",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark14": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 采样过期",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark15": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 正常",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark16": {
+    "chapter": "树形列表与数据表",
+    "title": "数据行 · 正常高内存",
+    "w": 782,
+    "h": 58,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DataDark17": {
+    "chapter": "树形列表与数据表",
+    "title": "批量操作 · 已选一项",
+    "w": 785,
+    "h": 86,
+    "pad": 20,
+    "theme": "深色"
+  },
+  "PhoneLight01": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 提问气泡",
+    "w": 281,
+    "h": 50,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight02": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 实验滑杆",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight03": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 会话输入区",
+    "w": 384,
+    "h": 112,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight04": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 会话底栏",
+    "w": 380,
+    "h": 72,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight05": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 书稿分段",
+    "w": 382,
+    "h": 47,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight06": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 资料引用",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight07": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 选文菜单",
+    "w": 364,
+    "h": 70,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight08": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 确认底栏",
+    "w": 382,
+    "h": 74,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight09": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 分组筛选",
+    "w": 382,
+    "h": 45,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight10": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 主机指标",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight11": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 告警与检查",
+    "w": 380,
+    "h": 89,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneLight12": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 服务器底栏",
+    "w": 380,
+    "h": 72,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "PhoneDark01": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 提问气泡",
+    "w": 281,
+    "h": 50,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark02": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 实验滑杆",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark03": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 会话输入区",
+    "w": 384,
+    "h": 112,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark04": {
+    "chapter": "手机端组合控件",
+    "title": "问雀 · 会话底栏",
+    "w": 380,
+    "h": 72,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark05": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 书稿分段",
+    "w": 382,
+    "h": 47,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark06": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 资料引用",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark07": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 选文菜单",
+    "w": 364,
+    "h": 70,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark08": {
+    "chapter": "手机端组合控件",
+    "title": "织章 · 确认底栏",
+    "w": 382,
+    "h": 74,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark09": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 分组筛选",
+    "w": 382,
+    "h": 45,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark10": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 主机指标",
+    "w": 380,
+    "h": 115,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark11": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 告警与检查",
+    "w": 380,
+    "h": 89,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "PhoneDark12": {
+    "chapter": "手机端组合控件",
+    "title": "巡燕 · 服务器底栏",
+    "w": 380,
+    "h": 72,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "AdvancedLight01": {
+    "chapter": "日期、标签与文件",
+    "title": "日期 · 已选范围",
+    "w": 404,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight02": {
+    "chapter": "日期、标签与文件",
+    "title": "日历 · 区间与键盘焦点",
+    "w": 404,
+    "h": 401,
+    "pad": 21,
+    "theme": "浅色"
+  },
+  "AdvancedLight03": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 默认",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight04": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 选中",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight05": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 悬停",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight06": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 键盘焦点",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight07": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 禁用",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight08": {
+    "chapter": "日期、标签与文件",
+    "title": "多选输入 · 汇总",
+    "w": 413,
+    "h": 70,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight09": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 拖入高亮",
+    "w": 438,
+    "h": 190,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight10": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 上传中",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight11": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 已完成",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedLight12": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 上传失败",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "AdvancedDark01": {
+    "chapter": "日期、标签与文件",
+    "title": "日期 · 已选范围",
+    "w": 404,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark02": {
+    "chapter": "日期、标签与文件",
+    "title": "日历 · 区间与键盘焦点",
+    "w": 404,
+    "h": 401,
+    "pad": 21,
+    "theme": "深色"
+  },
+  "AdvancedDark03": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 默认",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark04": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 选中",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark05": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 悬停",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark06": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 键盘焦点",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark07": {
+    "chapter": "日期、标签与文件",
+    "title": "筛选标签 · 禁用",
+    "w": 176,
+    "h": 42,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark08": {
+    "chapter": "日期、标签与文件",
+    "title": "多选输入 · 汇总",
+    "w": 413,
+    "h": 70,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark09": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 拖入高亮",
+    "w": 438,
+    "h": 190,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark10": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 上传中",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark11": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 已完成",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "AdvancedDark12": {
+    "chapter": "日期、标签与文件",
+    "title": "文件 · 上传失败",
+    "w": 433,
+    "h": 96,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "BTouchLight01": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 默认",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight02": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 悬停",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight03": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 按下",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight04": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 键盘焦点",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight05": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 加载中",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight06": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 禁用",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight07": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 成功",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight08": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 默认",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight09": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 悬停",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight10": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 按下",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight11": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 键盘焦点",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight12": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 加载中",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight13": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 禁用",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight14": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 成功",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight15": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 默认",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight16": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 悬停",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight17": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 按下",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight18": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 键盘焦点",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight19": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 加载中",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight20": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 禁用",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchLight21": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 成功",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "浅色"
+  },
+  "BTouchDark01": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 默认",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark02": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 悬停",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark03": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 按下",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark04": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 键盘焦点",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark05": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 加载中",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark06": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 禁用",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark07": {
+    "chapter": "按钮 · 三端对照",
+    "title": "PC · 保存更改 · 成功",
+    "w": 135,
+    "h": 32,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark08": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 默认",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark09": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 悬停",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark10": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 按下",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark11": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 键盘焦点",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark12": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 加载中",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark13": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 禁用",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark14": {
+    "chapter": "按钮 · 三端对照",
+    "title": "Pad · 保存更改 · 成功",
+    "w": 158,
+    "h": 44,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark15": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 默认",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark16": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 悬停",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark17": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 按下",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark18": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 键盘焦点",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark19": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 加载中",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark20": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 禁用",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "BTouchDark21": {
+    "chapter": "按钮 · 三端对照",
+    "title": "手机 · 保存更改 · 成功",
+    "w": 192,
+    "h": 48,
+    "pad": 12,
+    "theme": "深色"
+  },
+  "FTouchLight01": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 空白",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight02": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 输入中",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight03": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 选中",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight04": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 错误",
+    "w": 416,
+    "h": 70,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight05": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 有效",
+    "w": 416,
+    "h": 70,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight06": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 空白",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight07": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 输入中",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight08": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 选中",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight09": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 错误",
+    "w": 416,
+    "h": 76,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight10": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 有效",
+    "w": 416,
+    "h": 76,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight11": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 空白",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight12": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 输入中",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight13": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 选中",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight14": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 错误",
+    "w": 416,
+    "h": 80,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchLight15": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 有效",
+    "w": 416,
+    "h": 80,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "FTouchDark01": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 空白",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark02": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 输入中",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark03": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 选中",
+    "w": 416,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark04": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 错误",
+    "w": 416,
+    "h": 70,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark05": {
+    "chapter": "输入框 · 三端对照",
+    "title": "PC · 名称 · 有效",
+    "w": 416,
+    "h": 70,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark06": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 空白",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark07": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 输入中",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark08": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 选中",
+    "w": 416,
+    "h": 44,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark09": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 错误",
+    "w": 416,
+    "h": 76,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark10": {
+    "chapter": "输入框 · 三端对照",
+    "title": "Pad · 名称 · 有效",
+    "w": 416,
+    "h": 76,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark11": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 空白",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark12": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 输入中",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark13": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 选中",
+    "w": 416,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark14": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 错误",
+    "w": 416,
+    "h": 80,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "FTouchDark15": {
+    "chapter": "输入框 · 三端对照",
+    "title": "手机 · 名称 · 有效",
+    "w": 416,
+    "h": 80,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchLight01": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 默认",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight02": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 悬停",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight03": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 按下",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight04": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 键盘焦点",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight05": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 已选择",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight06": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 禁用",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight07": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "Pad · 选择视图",
+    "w": 406,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight08": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "Pad · 视图菜单",
+    "w": 406,
+    "h": 313,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "DTouchLight09": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "手机 · 选择视图",
+    "w": 406,
+    "h": 48,
+    "pad": 9,
+    "theme": "浅色"
+  },
+  "DTouchLight10": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "手机 · 视图菜单",
+    "w": 406,
+    "h": 406,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "DTouchDark01": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 默认",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark02": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 悬停",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark03": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 按下",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark04": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 键盘焦点",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark05": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 已选择",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark06": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "菜单项 · 禁用",
+    "w": 272,
+    "h": 38,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark07": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "Pad · 选择视图",
+    "w": 406,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark08": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "Pad · 视图菜单",
+    "w": 406,
+    "h": 313,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "DTouchDark09": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "手机 · 选择视图",
+    "w": 406,
+    "h": 48,
+    "pad": 9,
+    "theme": "深色"
+  },
+  "DTouchDark10": {
+    "chapter": "下拉菜单 · 三端对照",
+    "title": "手机 · 视图菜单",
+    "w": 406,
+    "h": 406,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "MTouchLight01": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "PC · 离开确认",
+    "w": 388,
+    "h": 224,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "MTouchLight02": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "Pad · 离开确认",
+    "w": 398,
+    "h": 254,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "MTouchLight03": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "手机 · 离开确认",
+    "w": 398,
+    "h": 302,
+    "pad": 24,
+    "theme": "浅色"
+  },
+  "MTouchDark01": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "PC · 离开确认",
+    "w": 388,
+    "h": 224,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "MTouchDark02": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "Pad · 离开确认",
+    "w": 398,
+    "h": 254,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "MTouchDark03": {
+    "chapter": "弹窗 · 三端对照",
+    "title": "手机 · 离开确认",
+    "w": 398,
+    "h": 302,
+    "pad": 24,
+    "theme": "深色"
+  },
+  "ITouchLight01": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 默认",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight02": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 悬停",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight03": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 按下",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight04": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 焦点",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight05": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 选中",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight06": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 选中焦点",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight07": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 禁用",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight08": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 默认",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight09": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 悬停",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight10": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 按下",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight11": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 焦点",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight12": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 选中",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight13": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 选中焦点",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight14": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 禁用",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight15": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 默认",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight16": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 悬停",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight17": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 按下",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight18": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 焦点",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight19": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 选中",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight20": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 选中焦点",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchLight21": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 禁用",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "浅色"
+  },
+  "ITouchDark01": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 默认",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark02": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 悬停",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark03": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 按下",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark04": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 焦点",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark05": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 选中",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark06": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 选中焦点",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark07": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "PC · 收藏 · 禁用",
+    "w": 34,
+    "h": 34,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark08": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 默认",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark09": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 悬停",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark10": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 按下",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark11": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 焦点",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark12": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 选中",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark13": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 选中焦点",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark14": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "Pad · 收藏 · 禁用",
+    "w": 44,
+    "h": 44,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark15": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 默认",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark16": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 悬停",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark17": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 按下",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark18": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 焦点",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark19": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 选中",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark20": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 选中焦点",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  },
+  "ITouchDark21": {
+    "chapter": "图标按钮 · 三端对照",
+    "title": "手机 · 收藏 · 禁用",
+    "w": 48,
+    "h": 48,
+    "pad": 0,
+    "theme": "深色"
+  }
+}

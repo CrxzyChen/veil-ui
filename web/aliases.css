@@ -1,0 +1,21 @@
+/* Choose one mapping for the migrated container. Host product layout and command bindings are unchanged. */
+[data-veil="forge"][data-v-alias] {
+  --bg:var(--v-base); --surface:var(--v-base); --surface-2:var(--v-panel); --surface-3:var(--v-raised);
+  --line:var(--v-line); --line-strong:var(--v-edge); --text:var(--v-ink); --muted:var(--v-sub);
+  --faint:var(--v-dim); --accent:var(--v-link); --accent-soft:var(--v-select);
+  --green:var(--v-success); --warning:var(--v-warning); --danger:var(--v-error);
+}
+[data-veil="image"][data-v-alias] {
+  --canvas:var(--v-base); --base:var(--v-base); --panel:var(--v-panel); --raised:var(--v-raised);
+  --hover:var(--v-solidHover); --active:var(--v-solidActive); --line:var(--v-line); --edge:var(--v-edge);
+  --ink:var(--v-ink); --muted:var(--v-sub); --dim:var(--v-dim); --off:var(--v-disabled);
+  --accent:var(--v-link); --tint:var(--v-select); --good:var(--v-success); --warn:var(--v-warning); --bad:var(--v-error);
+}
+[data-veil="wenque"][data-v-alias] {
+  --canvas:var(--v-base); --surface:var(--v-raised); --raised:var(--v-panel); --line:var(--v-line);
+  --strong:var(--v-edgeStrong); --text:var(--v-ink); --muted:var(--v-sub); --faint:var(--v-dim);
+  --accent:var(--v-link); --soft:var(--v-solidSelect); --green:var(--v-success); --glow:var(--v-warning);
+  --pale:var(--v-solidHover); --ui:var(--v-font-ui); --mono:var(--v-font-code);
+}
+/* If --accent previously doubled as button background, assign v-primary to that button
+   and replace hard-coded foregrounds in the host. Never apply to a canvas bitmap. */

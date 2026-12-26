@@ -1,0 +1,7 @@
+# Keep release artifacts and their byte checksums stable on every platform.
+* -text
+*.jpg binary
+*.png binary
+*.aar binary
+*.zip binary
+*.tgz binary

@@ -1,0 +1,16 @@
+{
+  "packages/veil-kit-ui-1.0.0.tgz": "5974719f04d9e0b88761573c2fd6fceb7d46e9d8a1185da97b7309bf272820f5",
+  "packages/veil-ui-1.0.0.aar": "cc6d9adbcf3a9f8dca266a6d947a06fb6ff510eb443c60b3d8ffbf570869b18b",
+  "android/dependencies.gradle.kts": "58466502b69736e970e80ad54fde65fb36cf47bd1cd6939fa41848cd7a904e08",
+  "android/VeilControls.kt": "7c4ec23db8c251f8a66a4be5afb4c4fd11faef21edcd3ee114c7a7ce7740e6dc",
+  "android/VeilMaterial.kt": "e562debe7f964b184e689068ea25d0b81d189b691c1f1341fd6e8e09a322db25",
+  "android/VeilPanels.kt": "62bdc3cba66caea5d68f66e29438419dd53ddf39f9828cf4f4ab77bb1e43c73b",
+  "android/VeilPaths.kt": "a2e3f486c63b20df58234e3c9f1fcb225bb10b2194b4a6239ba22d1872ffdb45",
+  "android/VeilTokens.kt": "95c1af0f9eaf11c7d3dc4faeb54b77859e15063e97b39afa81fdeb982f29248e",
+  "examples/ForgeInspector.tsx": "d12598f87ca41b05b022e8c598446d13fbe5725a7928ca31572279ea9bd12c6a",
+  "examples/ImageReview.vue": "f3c0300dedd634e9386a1c7402ca6376e8d30c8e2dedb4d66bab78a234c68dbd",
+  "examples/NativePanels.kt": "cb18aff25307457405f456070aa9cfb050baeda9910026e1b67df385feba8136",
+  "examples/Wenque.html": "1b0d7da478e68210a82844c6dd61dd3baeaecfdb6f75061fd99278762a0f7f27",
+  "web/dist/veil.css": "04b1ec7c227413ceaa1d78225260db5bbf8309a1f9ad25be5ba07600891fec09",
+  "web/dist/veil.global.js": "5479fcc66f714885c4d27a684efb54b189dc49d7fdd2ebea47597f679d383582"
+}

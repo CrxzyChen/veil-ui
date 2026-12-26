@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN" data-veil="forge" data-v-theme="light"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Veil UI · 组件工作台</title>
+<link rel="stylesheet" href="web/dist/veil.css"><link rel="stylesheet" href="preview/studio.css">
+<script src="web/dist/veil.global.js" defer></script><script src="preview/prism.js" defer></script><script src="preview/snippets.js" defer></script><script src="preview/studio.js" defer></script><script src="preview/pages.js" defer></script>
+</head><body>
+<header>
+<a href="#overview" class="brand" aria-label="Veil UI 首页"><svg viewBox="0 0 48 40" width="37" aria-hidden="true"><defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#11d8eb"/><stop offset="1" stop-color="#3750f9"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#90d5ff"/><stop offset="1" stop-color="#6937e9"/></linearGradient></defs><path fill="url(#a)" d="M0 5Q11 -1 19 6L33 27L25 38Q22 42 18 35Z"/><path fill="url(#b)" d="M16 29L30 5Q37 -2 47 3L27 36Q22 44 17 36Z"/><path d="M14 28Q20 32 25 27L38 7" fill="none" stroke="#FFFFFFAB"/></svg>Veil UI <span class="release">05</span></a>
+<div class="space"></div><veil-select id="product" placeholder="主题" value="forge"></veil-select>
+<div class="separator"></div>
+<veil-toolbar id="devices" label="组件尺寸" value="auto"></veil-toolbar>
+<div class="separator"></div>
+<veil-icon-button id="solid" icon="B107" label="减少透明效果" toggle></veil-icon-button>
+<veil-icon-button id="mode" icon="B119" label="切换至深色"></veil-icon-button>
+</header>
+<div class="shell">
+<aside class="glass side">
+<div class="nav-caption">组件工作台</div>
+<nav aria-label="组件分类" id="nav"></nav>
+<div class="bottom-links">
+<div class="nav-caption">开发资源</div>
+<button class="nav-item" id="guide"><veil-icon icon="B059"></veil-icon>接入指南<veil-icon icon="B027"></veil-icon></button>
+<a class="nav-item" href="tokens.json" download><veil-icon icon="B124"></veil-icon>设计参数<veil-icon icon="B064"></veil-icon></a>
+</div>
+<div class="side-foot"><span class="dot"></span>本地组件库 <code>v1.0.0</code></div>
+</aside>
+<main>
+<div class="heading"><div><div class="eyebrow" id="trail">VEIL DESIGN SYSTEM</div><h1 id="title">组件总览</h1></div>
+<div class="space"></div><veil-button id="code" icon="B124" label="查看代码"></veil-button></div>
+<div id="page"></div>
+</main></div>
+<veil-dialog id="snippet" heading="组件代码" confirm="复制代码" cancel="关闭"><veil-select id="which" placeholder="组件" value="VeilSlider"></veil-select><veil-tabs id="langs" value="web" label="调用方式"></veil-tabs><pre id="source"></pre><p class="fine" id="copyStatus" role="status"></p></veil-dialog>
+<veil-dialog id="docs" heading="快速接入" confirm="查看代码" cancel="关闭">
+<div class="docs"><strong>Web · React · Vue</strong><p>从 packages 目录安装本地 <a href="packages/veil-kit-ui-1.0.0.tgz" download>npm 包</a>，引入公共主题和组件。普通网页可以直接加载 web/dist 内的 CSS 和 JS。</p><pre>import '@veil-kit/ui/style.css'
+import '@veil-kit/ui'</pre><strong>Android · Compose</strong><p>引入 <a href="packages/veil-ui-1.0.0.aar" download>Release AAR</a> 和依赖，或接入 android 源码模块。向 VeilTheme 传入产品、明暗主题和可用宽度。</p><strong>Agent</strong><p>将 <a href="veil-ui/SKILL.md">veil-ui/SKILL.md</a> 指给 Agent。复用已有组件，按真实页面验证密度和交互。</p><a href="GUIDE.md">完整文档 ↗</a>　<a href="API.md">组件速查 ↗</a></div>
+</veil-dialog>
+<veil-toast id="toast"></veil-toast>
+</body></html>
+

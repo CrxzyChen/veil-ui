@@ -1,0 +1,4 @@
+interface:
+  display_name: "Veil UI"
+  short_description: "按 Veil 设计稿和组件库实现并核对 PC、Pad 与手机界面"
+  default_prompt: "使用 $veil-ui，按目标产品和端型选择 Veil 05 参考稿，复用组件并保留现有工作流，实现指定界面并核对深浅色截图。"

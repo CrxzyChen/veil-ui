@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN" data-veil="wenque" data-v-theme="light">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>问雀 · 输入组件示例</title>
+<link rel="stylesheet" href="../web/dist/veil.css">
+<script defer src="../web/dist/veil.global.js"></script>
+<style>body{margin:16px auto;max-width:500px;padding:14px;background:var(--v-base)}form{display:grid;gap:12px}</style>
+<veil-surface kind="body">
+  <form>
+    <veil-textarea name="question" required label="问雀" placeholder="输入学习问题"></veil-textarea>
+    <veil-button type="submit" kind="primary" icon="B079" label="发送"></veil-button>
+    <veil-switch id="night" label="深色模式"></veil-switch>
+  </form>
+</veil-surface>
+<veil-toast></veil-toast>
+<script>
+document.querySelector('#night').addEventListener('veil-change',e=>{
+  document.documentElement.dataset.vTheme=e.detail.checked?'dark':'light'
+})
+document.querySelector('form').onsubmit=e=>{
+  e.preventDefault()
+  const q=new FormData(e.target).get('question').trim()
+  document.querySelector('veil-toast').show(q?'本地示例已收到问题':'请输入问题',q?'success':'warning')
+}
+</script></html>

@@ -1,0 +1,17 @@
+{
+  "name":"@veil-kit/ui","version":"1.0.0","private":true,"type":"module",
+  "description":"Veil 05 UI • browser components, React and Vue entry points",
+  "exports": {
+    ".":{"types":"./index.d.ts","default":"./dist/index.js"},
+    "./react":{"types":"./react.d.ts","default":"./react.js"},
+    "./vue":{"types":"./vue.d.ts","default":"./vue.js"},
+    "./style.css":"./dist/veil.css",
+    "./global":"./dist/veil.global.js"
+  },
+  "main":"dist/index.js","types":"index.d.ts",
+  "files":["dist","*.d.ts","react.js","vue.js","README.md"],
+  "scripts":{"build":"node build.mjs"},
+  "devDependencies":{"esbuild":"0.25.11"},
+  "peerDependencies":{"react":">=19","vue":"^3.5.0"},
+  "peerDependenciesMeta":{"react":{"optional":true},"vue":{"optional":true}}
+}

@@ -1,0 +1,373 @@
+{
+  "ForgePC": {
+    "title": "Forge Studio · PC · 场景编辑",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ForgePCLight.jpg",
+    "dark": "boards/ForgePCDark.jpg"
+  },
+  "ForgePad": {
+    "title": "Forge Studio · Pad · 场景联查",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/ForgePadLight.jpg",
+    "dark": "boards/ForgePadDark.jpg"
+  },
+  "ForgeColor": {
+    "title": "Forge Studio · Pad · 材质编辑",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/ForgeColorLight.jpg",
+    "dark": "boards/ForgeColorDark.jpg"
+  },
+  "ImagePC": {
+    "title": "ImageStudio · PC · 自主创作与双图复核",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ImagePCLight.jpg",
+    "dark": "boards/ImagePCDark.jpg"
+  },
+  "ImagePad": {
+    "title": "ImageStudio · Pad · 双图复核与采纳",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/ImagePadLight.jpg",
+    "dark": "boards/ImagePadDark.jpg"
+  },
+  "ImageEditPC": {
+    "title": "ImageStudio · PC · 局部修图",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ImageEditPCLight.jpg",
+    "dark": "boards/ImageEditPCDark.jpg"
+  },
+  "ImageEditPad": {
+    "title": "ImageStudio · Pad · 局部修图",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/ImageEditPadLight.jpg",
+    "dark": "boards/ImageEditPadDark.jpg"
+  },
+  "ForgeScript": {
+    "title": "Forge Studio · PC · 脚本差异与变更审查",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ForgeScriptLight.jpg",
+    "dark": "boards/ForgeScriptDark.jpg"
+  },
+  "NovelPad": {
+    "title": "织章 · Pad · 书稿与资料并读",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/NovelPadLight.jpg",
+    "dark": "boards/NovelPadDark.jpg"
+  },
+  "NodePad": {
+    "title": "巡燕 · Pad · 主机监控与单机检查",
+    "width": 1194,
+    "height": 834,
+    "light": "boards/NodePadLight.jpg",
+    "dark": "boards/NodePadDark.jpg"
+  },
+  "WenChat": {
+    "title": "问雀 · 学习对话",
+    "width": 412,
+    "height": 892,
+    "light": "boards/WenChatLight.jpg",
+    "dark": "boards/WenChatDark.jpg"
+  },
+  "WenLens": {
+    "title": "问雀 · 光路实验",
+    "width": 412,
+    "height": 892,
+    "light": "boards/WenLensLight.jpg",
+    "dark": "boards/WenLensDark.jpg"
+  },
+  "NovelProof": {
+    "title": "织章 · NovelStudio · 新章校样",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NovelProofLight.jpg",
+    "dark": "boards/NovelProofDark.jpg"
+  },
+  "NovelIndex": {
+    "title": "织章 · NovelStudio · 资料索引",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NovelIndexLight.jpg",
+    "dark": "boards/NovelIndexDark.jpg"
+  },
+  "NodeHosts": {
+    "title": "巡燕 · 服务器清单",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NodeHostsLight.jpg",
+    "dark": "boards/NodeHostsDark.jpg"
+  },
+  "NodeDisk": {
+    "title": "巡燕 · 单机巡检结果",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NodeDiskLight.jpg",
+    "dark": "boards/NodeDiskDark.jpg"
+  },
+  "WenCards": {
+    "title": "问雀 · 收下复习卡",
+    "width": 412,
+    "height": 892,
+    "light": "boards/WenCardsLight.jpg",
+    "dark": "boards/WenCardsDark.jpg"
+  },
+  "NovelClip": {
+    "title": "织章 · NovelStudio · 选文与资料引用",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NovelClipLight.jpg",
+    "dark": "boards/NovelClipDark.jpg"
+  },
+  "NodePreview": {
+    "title": "巡燕 · 脱敏摘要预览",
+    "width": 412,
+    "height": 892,
+    "light": "boards/NodePreviewLight.jpg",
+    "dark": "boards/NodePreviewDark.jpg"
+  },
+  "ForgeTouch": {
+    "title": "Forge Studio · 移动端检查器概念",
+    "width": 412,
+    "height": 892,
+    "light": "boards/ForgeTouchLight.jpg",
+    "dark": "boards/ForgeTouchDark.jpg"
+  },
+  "Color": {
+    "title": "颜色与产品主题",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ColorLight.jpg",
+    "dark": "boards/ColorDark.jpg"
+  },
+  "Surfaces": {
+    "title": "半透明材质与层级",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/SurfacesLight.jpg",
+    "dark": "boards/SurfacesDark.jpg"
+  },
+  "Type": {
+    "title": "字体、间距与圆角",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/TypeLight.jpg",
+    "dark": "boards/TypeDark.jpg"
+  },
+  "Density": {
+    "title": "三端布局与密度",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/DensityLight.jpg",
+    "dark": "boards/DensityDark.jpg"
+  },
+  "Interaction": {
+    "title": "交互与动效",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/InteractionLight.jpg",
+    "dark": "boards/InteractionDark.jpg"
+  },
+  "Buttons": {
+    "title": "按钮",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ButtonsLight.jpg",
+    "dark": "boards/ButtonsDark.jpg"
+  },
+  "Fields": {
+    "title": "输入框",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/FieldsLight.jpg",
+    "dark": "boards/FieldsDark.jpg"
+  },
+  "Search": {
+    "title": "搜索与多行输入",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/SearchLight.jpg",
+    "dark": "boards/SearchDark.jpg"
+  },
+  "Dropdown": {
+    "title": "下拉菜单",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/DropdownLight.jpg",
+    "dark": "boards/DropdownDark.jpg"
+  },
+  "Menus": {
+    "title": "命令菜单与浮窗",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/MenusLight.jpg",
+    "dark": "boards/MenusDark.jpg"
+  },
+  "Choice": {
+    "title": "单选、复选与开关",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ChoiceLight.jpg",
+    "dark": "boards/ChoiceDark.jpg"
+  },
+  "Parameters": {
+    "title": "滑杆、步进与颜色",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ParametersLight.jpg",
+    "dark": "boards/ParametersDark.jpg"
+  },
+  "Dialogs": {
+    "title": "弹窗与对话框",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/DialogsLight.jpg",
+    "dark": "boards/DialogsDark.jpg"
+  },
+  "Sheets": {
+    "title": "底部面板与侧栏",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/SheetsLight.jpg",
+    "dark": "boards/SheetsDark.jpg"
+  },
+  "Notices": {
+    "title": "消息、横幅与标记",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/NoticesLight.jpg",
+    "dark": "boards/NoticesDark.jpg"
+  },
+  "Progress": {
+    "title": "加载、空白与恢复",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ProgressLight.jpg",
+    "dark": "boards/ProgressDark.jpg"
+  },
+  "Tabs": {
+    "title": "导航、标签页与分页",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/TabsLight.jpg",
+    "dark": "boards/TabsDark.jpg"
+  },
+  "Tools": {
+    "title": "专业工具与检查器",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ToolsLight.jpg",
+    "dark": "boards/ToolsDark.jpg"
+  },
+  "Data": {
+    "title": "树形列表与数据表",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/DataLight.jpg",
+    "dark": "boards/DataDark.jpg"
+  },
+  "Phone": {
+    "title": "手机端组合控件",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/PhoneLight.jpg",
+    "dark": "boards/PhoneDark.jpg"
+  },
+  "Advanced": {
+    "title": "日期、标签与文件",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/AdvancedLight.jpg",
+    "dark": "boards/AdvancedDark.jpg"
+  },
+  "Glyphs": {
+    "title": "图标与图标按钮",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/GlyphsLight.jpg",
+    "dark": "boards/GlyphsDark.jpg"
+  },
+  "LibraryA": {
+    "title": "图标库 · 通用",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/LibraryALight.jpg",
+    "dark": "boards/LibraryADark.jpg"
+  },
+  "LibraryB": {
+    "title": "图标库 · 专业",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/LibraryBLight.jpg",
+    "dark": "boards/LibraryBDark.jpg"
+  },
+  "BTouch": {
+    "title": "按钮 · 三端对照",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/BTouchLight.jpg",
+    "dark": "boards/BTouchDark.jpg"
+  },
+  "FTouch": {
+    "title": "输入框 · 三端对照",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/FTouchLight.jpg",
+    "dark": "boards/FTouchDark.jpg"
+  },
+  "DTouch": {
+    "title": "下拉菜单 · 三端对照",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/DTouchLight.jpg",
+    "dark": "boards/DTouchDark.jpg"
+  },
+  "MTouch": {
+    "title": "弹窗 · 三端对照",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/MTouchLight.jpg",
+    "dark": "boards/MTouchDark.jpg"
+  },
+  "ITouch": {
+    "title": "图标按钮 · 三端对照",
+    "width": 1600,
+    "height": 1000,
+    "light": "boards/ITouchLight.jpg",
+    "dark": "boards/ITouchDark.jpg"
+  },
+  "Forge": {
+    "title": "Forge Studio · 功能图标总览",
+    "width": 1600,
+    "height": 1368,
+    "light": "boards/ForgeLight.jpg",
+    "dark": "boards/ForgeDark.jpg"
+  },
+  "ForgeState": {
+    "title": "Forge Studio · 图标按钮与工具栏",
+    "width": 1600,
+    "height": 1240,
+    "light": "boards/ForgeStateLight.jpg",
+    "dark": "boards/ForgeStateDark.jpg"
+  },
+  "Image": {
+    "title": "ImageStudio · 功能图标总览",
+    "width": 1600,
+    "height": 1368,
+    "light": "boards/ImageLight.jpg",
+    "dark": "boards/ImageDark.jpg"
+  },
+  "ImageState": {
+    "title": "ImageStudio · 图标按钮与工具栏",
+    "width": 1600,
+    "height": 1240,
+    "light": "boards/ImageStateLight.jpg",
+    "dark": "boards/ImageStateDark.jpg"
+  }
+}

@@ -1,0 +1,3390 @@
+{
+  "B001": {
+    "name": "home",
+    "label": "首页",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B001-home.svg",
+      "svg/light/common/B001-home.svg",
+      "svg/dark/common/B001-home.svg"
+    ]
+  },
+  "B002": {
+    "name": "grid",
+    "label": "模块",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B002-grid.svg",
+      "svg/light/common/B002-grid.svg",
+      "svg/dark/common/B002-grid.svg"
+    ]
+  },
+  "B003": {
+    "name": "compass",
+    "label": "发现",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B003-compass.svg",
+      "svg/light/common/B003-compass.svg",
+      "svg/dark/common/B003-compass.svg"
+    ]
+  },
+  "B004": {
+    "name": "inbox",
+    "label": "收件箱",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B004-inbox.svg",
+      "svg/light/common/B004-inbox.svg",
+      "svg/dark/common/B004-inbox.svg"
+    ]
+  },
+  "B005": {
+    "name": "layers",
+    "label": "图层",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B005-layers.svg",
+      "svg/light/common/B005-layers.svg",
+      "svg/dark/common/B005-layers.svg"
+    ]
+  },
+  "B006": {
+    "name": "search",
+    "label": "搜索",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B006-search.svg",
+      "svg/light/common/B006-search.svg",
+      "svg/dark/common/B006-search.svg"
+    ]
+  },
+  "B007": {
+    "name": "menu",
+    "label": "菜单",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B007-menu.svg",
+      "svg/light/common/B007-menu.svg",
+      "svg/dark/common/B007-menu.svg"
+    ]
+  },
+  "B008": {
+    "name": "list",
+    "label": "列表",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B008-list.svg",
+      "svg/light/common/B008-list.svg",
+      "svg/dark/common/B008-list.svg"
+    ]
+  },
+  "B009": {
+    "name": "board",
+    "label": "看板",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B009-board.svg",
+      "svg/light/common/B009-board.svg",
+      "svg/dark/common/B009-board.svg"
+    ]
+  },
+  "B010": {
+    "name": "cards",
+    "label": "卡片",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B010-cards.svg",
+      "svg/light/common/B010-cards.svg",
+      "svg/dark/common/B010-cards.svg"
+    ]
+  },
+  "B011": {
+    "name": "panel",
+    "label": "侧栏",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B011-panel.svg",
+      "svg/light/common/B011-panel.svg",
+      "svg/dark/common/B011-panel.svg"
+    ]
+  },
+  "B012": {
+    "name": "tiles",
+    "label": "布局",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B012-tiles.svg",
+      "svg/light/common/B012-tiles.svg",
+      "svg/dark/common/B012-tiles.svg"
+    ]
+  },
+  "B013": {
+    "name": "map",
+    "label": "地图",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B013-map.svg",
+      "svg/light/common/B013-map.svg",
+      "svg/dark/common/B013-map.svg"
+    ]
+  },
+  "B014": {
+    "name": "pin",
+    "label": "位置",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B014-pin.svg",
+      "svg/light/common/B014-pin.svg",
+      "svg/dark/common/B014-pin.svg"
+    ]
+  },
+  "B015": {
+    "name": "locate",
+    "label": "定位",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B015-locate.svg",
+      "svg/light/common/B015-locate.svg",
+      "svg/dark/common/B015-locate.svg"
+    ]
+  },
+  "B016": {
+    "name": "globe",
+    "label": "全球",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B016-globe.svg",
+      "svg/light/common/B016-globe.svg",
+      "svg/dark/common/B016-globe.svg"
+    ]
+  },
+  "B017": {
+    "name": "route",
+    "label": "路线",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B017-route.svg",
+      "svg/light/common/B017-route.svg",
+      "svg/dark/common/B017-route.svg"
+    ]
+  },
+  "B018": {
+    "name": "cursor",
+    "label": "指针",
+    "group": "导航与视图",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B018-cursor.svg",
+      "svg/light/common/B018-cursor.svg",
+      "svg/dark/common/B018-cursor.svg"
+    ]
+  },
+  "B019": {
+    "name": "left",
+    "label": "向左",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B019-left.svg",
+      "svg/light/common/B019-left.svg",
+      "svg/dark/common/B019-left.svg"
+    ]
+  },
+  "B020": {
+    "name": "right",
+    "label": "向右",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B020-right.svg",
+      "svg/light/common/B020-right.svg",
+      "svg/dark/common/B020-right.svg"
+    ]
+  },
+  "B021": {
+    "name": "up",
+    "label": "向上",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B021-up.svg",
+      "svg/light/common/B021-up.svg",
+      "svg/dark/common/B021-up.svg"
+    ]
+  },
+  "B022": {
+    "name": "down",
+    "label": "向下",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B022-down.svg",
+      "svg/light/common/B022-down.svg",
+      "svg/dark/common/B022-down.svg"
+    ]
+  },
+  "B023": {
+    "name": "back",
+    "label": "后退",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B023-back.svg",
+      "svg/light/common/B023-back.svg",
+      "svg/dark/common/B023-back.svg"
+    ]
+  },
+  "B024": {
+    "name": "forward",
+    "label": "前进",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B024-forward.svg",
+      "svg/light/common/B024-forward.svg",
+      "svg/dark/common/B024-forward.svg"
+    ]
+  },
+  "B025": {
+    "name": "rise",
+    "label": "上移",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B025-rise.svg",
+      "svg/light/common/B025-rise.svg",
+      "svg/dark/common/B025-rise.svg"
+    ]
+  },
+  "B026": {
+    "name": "fall",
+    "label": "下移",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B026-fall.svg",
+      "svg/light/common/B026-fall.svg",
+      "svg/dark/common/B026-fall.svg"
+    ]
+  },
+  "B027": {
+    "name": "diagonal",
+    "label": "跳转",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B027-diagonal.svg",
+      "svg/light/common/B027-diagonal.svg",
+      "svg/dark/common/B027-diagonal.svg"
+    ]
+  },
+  "B028": {
+    "name": "enter",
+    "label": "进入",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B028-enter.svg",
+      "svg/light/common/B028-enter.svg",
+      "svg/dark/common/B028-enter.svg"
+    ]
+  },
+  "B029": {
+    "name": "refresh",
+    "label": "刷新",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B029-refresh.svg",
+      "svg/light/common/B029-refresh.svg",
+      "svg/dark/common/B029-refresh.svg"
+    ]
+  },
+  "B030": {
+    "name": "undo",
+    "label": "撤销",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B030-undo.svg",
+      "svg/light/common/B030-undo.svg",
+      "svg/dark/common/B030-undo.svg"
+    ]
+  },
+  "B031": {
+    "name": "redo",
+    "label": "重做",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B031-redo.svg",
+      "svg/light/common/B031-redo.svg",
+      "svg/dark/common/B031-redo.svg"
+    ]
+  },
+  "B032": {
+    "name": "swap",
+    "label": "切换",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B032-swap.svg",
+      "svg/light/common/B032-swap.svg",
+      "svg/dark/common/B032-swap.svg"
+    ]
+  },
+  "B033": {
+    "name": "sort",
+    "label": "排序",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B033-sort.svg",
+      "svg/light/common/B033-sort.svg",
+      "svg/dark/common/B033-sort.svg"
+    ]
+  },
+  "B034": {
+    "name": "expand",
+    "label": "展开",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B034-expand.svg",
+      "svg/light/common/B034-expand.svg",
+      "svg/dark/common/B034-expand.svg"
+    ]
+  },
+  "B035": {
+    "name": "shrink",
+    "label": "收起",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B035-shrink.svg",
+      "svg/light/common/B035-shrink.svg",
+      "svg/dark/common/B035-shrink.svg"
+    ]
+  },
+  "B036": {
+    "name": "full",
+    "label": "全屏",
+    "group": "方向与移动",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B036-full.svg",
+      "svg/light/common/B036-full.svg",
+      "svg/dark/common/B036-full.svg"
+    ]
+  },
+  "B037": {
+    "name": "plus",
+    "label": "添加",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B037-plus.svg",
+      "svg/light/common/B037-plus.svg",
+      "svg/dark/common/B037-plus.svg"
+    ]
+  },
+  "B038": {
+    "name": "minus",
+    "label": "减去",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B038-minus.svg",
+      "svg/light/common/B038-minus.svg",
+      "svg/dark/common/B038-minus.svg"
+    ]
+  },
+  "B039": {
+    "name": "close",
+    "label": "关闭",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B039-close.svg",
+      "svg/light/common/B039-close.svg",
+      "svg/dark/common/B039-close.svg"
+    ]
+  },
+  "B040": {
+    "name": "tick",
+    "label": "确认",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B040-tick.svg",
+      "svg/light/common/B040-tick.svg",
+      "svg/dark/common/B040-tick.svg"
+    ]
+  },
+  "B041": {
+    "name": "more",
+    "label": "更多",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B041-more.svg",
+      "svg/light/common/B041-more.svg",
+      "svg/dark/common/B041-more.svg"
+    ]
+  },
+  "B042": {
+    "name": "dots",
+    "label": "选项",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B042-dots.svg",
+      "svg/light/common/B042-dots.svg",
+      "svg/dark/common/B042-dots.svg"
+    ]
+  },
+  "B043": {
+    "name": "edit",
+    "label": "编辑",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B043-edit.svg",
+      "svg/light/common/B043-edit.svg",
+      "svg/dark/common/B043-edit.svg"
+    ]
+  },
+  "B044": {
+    "name": "write",
+    "label": "撰写",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B044-write.svg",
+      "svg/light/common/B044-write.svg",
+      "svg/dark/common/B044-write.svg"
+    ]
+  },
+  "B045": {
+    "name": "copy",
+    "label": "复制",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B045-copy.svg",
+      "svg/light/common/B045-copy.svg",
+      "svg/dark/common/B045-copy.svg"
+    ]
+  },
+  "B046": {
+    "name": "trash",
+    "label": "删除",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B046-trash.svg",
+      "svg/light/common/B046-trash.svg",
+      "svg/dark/common/B046-trash.svg"
+    ]
+  },
+  "B047": {
+    "name": "filter",
+    "label": "筛选",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B047-filter.svg",
+      "svg/light/common/B047-filter.svg",
+      "svg/dark/common/B047-filter.svg"
+    ]
+  },
+  "B048": {
+    "name": "tune",
+    "label": "调节",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B048-tune.svg",
+      "svg/light/common/B048-tune.svg",
+      "svg/dark/common/B048-tune.svg"
+    ]
+  },
+  "B049": {
+    "name": "link",
+    "label": "链接",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B049-link.svg",
+      "svg/light/common/B049-link.svg",
+      "svg/dark/common/B049-link.svg"
+    ]
+  },
+  "B050": {
+    "name": "lock",
+    "label": "锁定",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B050-lock.svg",
+      "svg/light/common/B050-lock.svg",
+      "svg/dark/common/B050-lock.svg"
+    ]
+  },
+  "B051": {
+    "name": "unlock",
+    "label": "解锁",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B051-unlock.svg",
+      "svg/light/common/B051-unlock.svg",
+      "svg/dark/common/B051-unlock.svg"
+    ]
+  },
+  "B052": {
+    "name": "eye",
+    "label": "可见",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B052-eye.svg",
+      "svg/light/common/B052-eye.svg",
+      "svg/dark/common/B052-eye.svg"
+    ]
+  },
+  "B053": {
+    "name": "hidden",
+    "label": "隐藏",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B053-hidden.svg",
+      "svg/light/common/B053-hidden.svg",
+      "svg/dark/common/B053-hidden.svg"
+    ]
+  },
+  "B054": {
+    "name": "check",
+    "label": "选中",
+    "group": "基础操作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B054-check.svg",
+      "svg/light/common/B054-check.svg",
+      "svg/dark/common/B054-check.svg"
+    ]
+  },
+  "B055": {
+    "name": "folder",
+    "label": "文件夹",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B055-folder.svg",
+      "svg/light/common/B055-folder.svg",
+      "svg/dark/common/B055-folder.svg"
+    ]
+  },
+  "B056": {
+    "name": "newfolder",
+    "label": "新建文件夹",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B056-newfolder.svg",
+      "svg/light/common/B056-newfolder.svg",
+      "svg/dark/common/B056-newfolder.svg"
+    ]
+  },
+  "B057": {
+    "name": "file",
+    "label": "文件",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B057-file.svg",
+      "svg/light/common/B057-file.svg",
+      "svg/dark/common/B057-file.svg"
+    ]
+  },
+  "B058": {
+    "name": "document",
+    "label": "文稿",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B058-document.svg",
+      "svg/light/common/B058-document.svg",
+      "svg/dark/common/B058-document.svg"
+    ]
+  },
+  "B059": {
+    "name": "book",
+    "label": "书本",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B059-book.svg",
+      "svg/light/common/B059-book.svg",
+      "svg/dark/common/B059-book.svg"
+    ]
+  },
+  "B060": {
+    "name": "archive",
+    "label": "归档",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B060-archive.svg",
+      "svg/light/common/B060-archive.svg",
+      "svg/dark/common/B060-archive.svg"
+    ]
+  },
+  "B061": {
+    "name": "attachment",
+    "label": "附件",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B061-attachment.svg",
+      "svg/light/common/B061-attachment.svg",
+      "svg/dark/common/B061-attachment.svg"
+    ]
+  },
+  "B062": {
+    "name": "clipboard",
+    "label": "剪贴板",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B062-clipboard.svg",
+      "svg/light/common/B062-clipboard.svg",
+      "svg/dark/common/B062-clipboard.svg"
+    ]
+  },
+  "B063": {
+    "name": "cloud",
+    "label": "云端",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B063-cloud.svg",
+      "svg/light/common/B063-cloud.svg",
+      "svg/dark/common/B063-cloud.svg"
+    ]
+  },
+  "B064": {
+    "name": "download",
+    "label": "下载",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B064-download.svg",
+      "svg/light/common/B064-download.svg",
+      "svg/dark/common/B064-download.svg"
+    ]
+  },
+  "B065": {
+    "name": "upload",
+    "label": "上传",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B065-upload.svg",
+      "svg/light/common/B065-upload.svg",
+      "svg/dark/common/B065-upload.svg"
+    ]
+  },
+  "B066": {
+    "name": "share",
+    "label": "分享",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B066-share.svg",
+      "svg/light/common/B066-share.svg",
+      "svg/dark/common/B066-share.svg"
+    ]
+  },
+  "B067": {
+    "name": "export",
+    "label": "导出",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B067-export.svg",
+      "svg/light/common/B067-export.svg",
+      "svg/dark/common/B067-export.svg"
+    ]
+  },
+  "B068": {
+    "name": "save",
+    "label": "保存",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B068-save.svg",
+      "svg/light/common/B068-save.svg",
+      "svg/dark/common/B068-save.svg"
+    ]
+  },
+  "B069": {
+    "name": "box",
+    "label": "方盒",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B069-box.svg",
+      "svg/light/common/B069-box.svg",
+      "svg/dark/common/B069-box.svg"
+    ]
+  },
+  "B070": {
+    "name": "database",
+    "label": "存储",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B070-database.svg",
+      "svg/light/common/B070-database.svg",
+      "svg/dark/common/B070-database.svg"
+    ]
+  },
+  "B071": {
+    "name": "print",
+    "label": "打印",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B071-print.svg",
+      "svg/light/common/B071-print.svg",
+      "svg/dark/common/B071-print.svg"
+    ]
+  },
+  "B072": {
+    "name": "tag",
+    "label": "标签",
+    "group": "文件与传输",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B072-tag.svg",
+      "svg/light/common/B072-tag.svg",
+      "svg/dark/common/B072-tag.svg"
+    ]
+  },
+  "B073": {
+    "name": "person",
+    "label": "用户",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B073-person.svg",
+      "svg/light/common/B073-person.svg",
+      "svg/dark/common/B073-person.svg"
+    ]
+  },
+  "B074": {
+    "name": "people",
+    "label": "群组",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B074-people.svg",
+      "svg/light/common/B074-people.svg",
+      "svg/dark/common/B074-people.svg"
+    ]
+  },
+  "B075": {
+    "name": "profile",
+    "label": "账户",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B075-profile.svg",
+      "svg/light/common/B075-profile.svg",
+      "svg/dark/common/B075-profile.svg"
+    ]
+  },
+  "B076": {
+    "name": "invite",
+    "label": "添加好友",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B076-invite.svg",
+      "svg/light/common/B076-invite.svg",
+      "svg/dark/common/B076-invite.svg"
+    ]
+  },
+  "B077": {
+    "name": "chat",
+    "label": "消息",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B077-chat.svg",
+      "svg/light/common/B077-chat.svg",
+      "svg/dark/common/B077-chat.svg"
+    ]
+  },
+  "B078": {
+    "name": "mail",
+    "label": "邮件",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B078-mail.svg",
+      "svg/light/common/B078-mail.svg",
+      "svg/dark/common/B078-mail.svg"
+    ]
+  },
+  "B079": {
+    "name": "send",
+    "label": "发送",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B079-send.svg",
+      "svg/light/common/B079-send.svg",
+      "svg/dark/common/B079-send.svg"
+    ]
+  },
+  "B080": {
+    "name": "phone",
+    "label": "电话",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B080-phone.svg",
+      "svg/light/common/B080-phone.svg",
+      "svg/dark/common/B080-phone.svg"
+    ]
+  },
+  "B081": {
+    "name": "bell",
+    "label": "通知",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B081-bell.svg",
+      "svg/light/common/B081-bell.svg",
+      "svg/dark/common/B081-bell.svg"
+    ]
+  },
+  "B082": {
+    "name": "heart",
+    "label": "喜欢",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B082-heart.svg",
+      "svg/light/common/B082-heart.svg",
+      "svg/dark/common/B082-heart.svg"
+    ]
+  },
+  "B083": {
+    "name": "star",
+    "label": "星标",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B083-star.svg",
+      "svg/light/common/B083-star.svg",
+      "svg/dark/common/B083-star.svg"
+    ]
+  },
+  "B084": {
+    "name": "bookmark",
+    "label": "收藏",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B084-bookmark.svg",
+      "svg/light/common/B084-bookmark.svg",
+      "svg/dark/common/B084-bookmark.svg"
+    ]
+  },
+  "B085": {
+    "name": "smile",
+    "label": "表情",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B085-smile.svg",
+      "svg/light/common/B085-smile.svg",
+      "svg/dark/common/B085-smile.svg"
+    ]
+  },
+  "B086": {
+    "name": "flag",
+    "label": "标记",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B086-flag.svg",
+      "svg/light/common/B086-flag.svg",
+      "svg/dark/common/B086-flag.svg"
+    ]
+  },
+  "B087": {
+    "name": "at",
+    "label": "提及",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B087-at.svg",
+      "svg/light/common/B087-at.svg",
+      "svg/dark/common/B087-at.svg"
+    ]
+  },
+  "B088": {
+    "name": "network",
+    "label": "关联",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B088-network.svg",
+      "svg/light/common/B088-network.svg",
+      "svg/dark/common/B088-network.svg"
+    ]
+  },
+  "B089": {
+    "name": "like",
+    "label": "赞",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B089-like.svg",
+      "svg/light/common/B089-like.svg",
+      "svg/dark/common/B089-like.svg"
+    ]
+  },
+  "B090": {
+    "name": "badge",
+    "label": "荣誉",
+    "group": "沟通与协作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B090-badge.svg",
+      "svg/light/common/B090-badge.svg",
+      "svg/dark/common/B090-badge.svg"
+    ]
+  },
+  "B091": {
+    "name": "photo",
+    "label": "图片",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B091-photo.svg",
+      "svg/light/common/B091-photo.svg",
+      "svg/dark/common/B091-photo.svg"
+    ]
+  },
+  "B092": {
+    "name": "camera",
+    "label": "相机",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B092-camera.svg",
+      "svg/light/common/B092-camera.svg",
+      "svg/dark/common/B092-camera.svg"
+    ]
+  },
+  "B093": {
+    "name": "video",
+    "label": "摄像",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B093-video.svg",
+      "svg/light/common/B093-video.svg",
+      "svg/dark/common/B093-video.svg"
+    ]
+  },
+  "B094": {
+    "name": "music",
+    "label": "音乐",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B094-music.svg",
+      "svg/light/common/B094-music.svg",
+      "svg/dark/common/B094-music.svg"
+    ]
+  },
+  "B095": {
+    "name": "mic",
+    "label": "麦克风",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B095-mic.svg",
+      "svg/light/common/B095-mic.svg",
+      "svg/dark/common/B095-mic.svg"
+    ]
+  },
+  "B096": {
+    "name": "volume",
+    "label": "声音",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B096-volume.svg",
+      "svg/light/common/B096-volume.svg",
+      "svg/dark/common/B096-volume.svg"
+    ]
+  },
+  "B097": {
+    "name": "mute",
+    "label": "静音",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B097-mute.svg",
+      "svg/light/common/B097-mute.svg",
+      "svg/dark/common/B097-mute.svg"
+    ]
+  },
+  "B098": {
+    "name": "play",
+    "label": "播放",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B098-play.svg",
+      "svg/light/common/B098-play.svg",
+      "svg/dark/common/B098-play.svg"
+    ]
+  },
+  "B099": {
+    "name": "pause",
+    "label": "暂停",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B099-pause.svg",
+      "svg/light/common/B099-pause.svg",
+      "svg/dark/common/B099-pause.svg"
+    ]
+  },
+  "B100": {
+    "name": "next",
+    "label": "下一首",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B100-next.svg",
+      "svg/light/common/B100-next.svg",
+      "svg/dark/common/B100-next.svg"
+    ]
+  },
+  "B101": {
+    "name": "previous",
+    "label": "上一首",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B101-previous.svg",
+      "svg/light/common/B101-previous.svg",
+      "svg/dark/common/B101-previous.svg"
+    ]
+  },
+  "B102": {
+    "name": "headphones",
+    "label": "耳机",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B102-headphones.svg",
+      "svg/light/common/B102-headphones.svg",
+      "svg/dark/common/B102-headphones.svg"
+    ]
+  },
+  "B103": {
+    "name": "wave",
+    "label": "声波",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B103-wave.svg",
+      "svg/light/common/B103-wave.svg",
+      "svg/dark/common/B103-wave.svg"
+    ]
+  },
+  "B104": {
+    "name": "crop",
+    "label": "裁切",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B104-crop.svg",
+      "svg/light/common/B104-crop.svg",
+      "svg/dark/common/B104-crop.svg"
+    ]
+  },
+  "B105": {
+    "name": "pen",
+    "label": "钢笔",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B105-pen.svg",
+      "svg/light/common/B105-pen.svg",
+      "svg/dark/common/B105-pen.svg"
+    ]
+  },
+  "B106": {
+    "name": "palette",
+    "label": "调色",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B106-palette.svg",
+      "svg/light/common/B106-palette.svg",
+      "svg/dark/common/B106-palette.svg"
+    ]
+  },
+  "B107": {
+    "name": "contrast",
+    "label": "对比",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B107-contrast.svg",
+      "svg/light/common/B107-contrast.svg",
+      "svg/dark/common/B107-contrast.svg"
+    ]
+  },
+  "B108": {
+    "name": "type",
+    "label": "文字",
+    "group": "图像与媒体",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B108-type.svg",
+      "svg/light/common/B108-type.svg",
+      "svg/dark/common/B108-type.svg"
+    ]
+  },
+  "B109": {
+    "name": "monitor",
+    "label": "电脑",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B109-monitor.svg",
+      "svg/light/common/B109-monitor.svg",
+      "svg/dark/common/B109-monitor.svg"
+    ]
+  },
+  "B110": {
+    "name": "tablet",
+    "label": "平板",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B110-tablet.svg",
+      "svg/light/common/B110-tablet.svg",
+      "svg/dark/common/B110-tablet.svg"
+    ]
+  },
+  "B111": {
+    "name": "mobile",
+    "label": "手机",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B111-mobile.svg",
+      "svg/light/common/B111-mobile.svg",
+      "svg/dark/common/B111-mobile.svg"
+    ]
+  },
+  "B112": {
+    "name": "watch",
+    "label": "手表",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B112-watch.svg",
+      "svg/light/common/B112-watch.svg",
+      "svg/dark/common/B112-watch.svg"
+    ]
+  },
+  "B113": {
+    "name": "keyboard",
+    "label": "键盘",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B113-keyboard.svg",
+      "svg/light/common/B113-keyboard.svg",
+      "svg/dark/common/B113-keyboard.svg"
+    ]
+  },
+  "B114": {
+    "name": "wifi",
+    "label": "无线",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B114-wifi.svg",
+      "svg/light/common/B114-wifi.svg",
+      "svg/dark/common/B114-wifi.svg"
+    ]
+  },
+  "B115": {
+    "name": "bluetooth",
+    "label": "蓝牙",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B115-bluetooth.svg",
+      "svg/light/common/B115-bluetooth.svg",
+      "svg/dark/common/B115-bluetooth.svg"
+    ]
+  },
+  "B116": {
+    "name": "battery",
+    "label": "电池",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B116-battery.svg",
+      "svg/light/common/B116-battery.svg",
+      "svg/dark/common/B116-battery.svg"
+    ]
+  },
+  "B117": {
+    "name": "bolt",
+    "label": "闪电",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B117-bolt.svg",
+      "svg/light/common/B117-bolt.svg",
+      "svg/dark/common/B117-bolt.svg"
+    ]
+  },
+  "B118": {
+    "name": "sun",
+    "label": "明亮",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B118-sun.svg",
+      "svg/light/common/B118-sun.svg",
+      "svg/dark/common/B118-sun.svg"
+    ]
+  },
+  "B119": {
+    "name": "moon",
+    "label": "深色",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B119-moon.svg",
+      "svg/light/common/B119-moon.svg",
+      "svg/dark/common/B119-moon.svg"
+    ]
+  },
+  "B120": {
+    "name": "settings",
+    "label": "设置",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B120-settings.svg",
+      "svg/light/common/B120-settings.svg",
+      "svg/dark/common/B120-settings.svg"
+    ]
+  },
+  "B121": {
+    "name": "shield",
+    "label": "安全",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B121-shield.svg",
+      "svg/light/common/B121-shield.svg",
+      "svg/dark/common/B121-shield.svg"
+    ]
+  },
+  "B122": {
+    "name": "fingerprint",
+    "label": "指纹",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B122-fingerprint.svg",
+      "svg/light/common/B122-fingerprint.svg",
+      "svg/dark/common/B122-fingerprint.svg"
+    ]
+  },
+  "B123": {
+    "name": "scan",
+    "label": "扫描",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B123-scan.svg",
+      "svg/light/common/B123-scan.svg",
+      "svg/dark/common/B123-scan.svg"
+    ]
+  },
+  "B124": {
+    "name": "code",
+    "label": "代码",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B124-code.svg",
+      "svg/light/common/B124-code.svg",
+      "svg/dark/common/B124-code.svg"
+    ]
+  },
+  "B125": {
+    "name": "power",
+    "label": "电源",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B125-power.svg",
+      "svg/light/common/B125-power.svg",
+      "svg/dark/common/B125-power.svg"
+    ]
+  },
+  "B126": {
+    "name": "spark",
+    "label": "灵感",
+    "group": "系统与设备",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B126-spark.svg",
+      "svg/light/common/B126-spark.svg",
+      "svg/dark/common/B126-spark.svg"
+    ]
+  },
+  "B127": {
+    "name": "calendar",
+    "label": "日历",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B127-calendar.svg",
+      "svg/light/common/B127-calendar.svg",
+      "svg/dark/common/B127-calendar.svg"
+    ]
+  },
+  "B128": {
+    "name": "clock",
+    "label": "时钟",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B128-clock.svg",
+      "svg/light/common/B128-clock.svg",
+      "svg/dark/common/B128-clock.svg"
+    ]
+  },
+  "B129": {
+    "name": "timer",
+    "label": "计时",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B129-timer.svg",
+      "svg/light/common/B129-timer.svg",
+      "svg/dark/common/B129-timer.svg"
+    ]
+  },
+  "B130": {
+    "name": "history",
+    "label": "历史",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B130-history.svg",
+      "svg/light/common/B130-history.svg",
+      "svg/dark/common/B130-history.svg"
+    ]
+  },
+  "B131": {
+    "name": "chart",
+    "label": "统计",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B131-chart.svg",
+      "svg/light/common/B131-chart.svg",
+      "svg/dark/common/B131-chart.svg"
+    ]
+  },
+  "B132": {
+    "name": "trend",
+    "label": "趋势",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B132-trend.svg",
+      "svg/light/common/B132-trend.svg",
+      "svg/dark/common/B132-trend.svg"
+    ]
+  },
+  "B133": {
+    "name": "pie",
+    "label": "占比",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B133-pie.svg",
+      "svg/light/common/B133-pie.svg",
+      "svg/dark/common/B133-pie.svg"
+    ]
+  },
+  "B134": {
+    "name": "pulse",
+    "label": "活动",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B134-pulse.svg",
+      "svg/light/common/B134-pulse.svg",
+      "svg/dark/common/B134-pulse.svg"
+    ]
+  },
+  "B135": {
+    "name": "target",
+    "label": "目标",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B135-target.svg",
+      "svg/light/common/B135-target.svg",
+      "svg/dark/common/B135-target.svg"
+    ]
+  },
+  "B136": {
+    "name": "add",
+    "label": "新增",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B136-add.svg",
+      "svg/light/common/B136-add.svg",
+      "svg/dark/common/B136-add.svg"
+    ]
+  },
+  "B137": {
+    "name": "success",
+    "label": "成功",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B137-success.svg",
+      "svg/light/common/B137-success.svg",
+      "svg/dark/common/B137-success.svg"
+    ]
+  },
+  "B138": {
+    "name": "failure",
+    "label": "失败",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B138-failure.svg",
+      "svg/light/common/B138-failure.svg",
+      "svg/dark/common/B138-failure.svg"
+    ]
+  },
+  "B139": {
+    "name": "info",
+    "label": "提示",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B139-info.svg",
+      "svg/light/common/B139-info.svg",
+      "svg/dark/common/B139-info.svg"
+    ]
+  },
+  "B140": {
+    "name": "warning",
+    "label": "警告",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B140-warning.svg",
+      "svg/light/common/B140-warning.svg",
+      "svg/dark/common/B140-warning.svg"
+    ]
+  },
+  "B141": {
+    "name": "help",
+    "label": "帮助",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B141-help.svg",
+      "svg/light/common/B141-help.svg",
+      "svg/dark/common/B141-help.svg"
+    ]
+  },
+  "B142": {
+    "name": "stop",
+    "label": "停止",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B142-stop.svg",
+      "svg/light/common/B142-stop.svg",
+      "svg/dark/common/B142-stop.svg"
+    ]
+  },
+  "B143": {
+    "name": "ban",
+    "label": "禁止",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B143-ban.svg",
+      "svg/light/common/B143-ban.svg",
+      "svg/dark/common/B143-ban.svg"
+    ]
+  },
+  "B144": {
+    "name": "loading",
+    "label": "加载",
+    "group": "时间与状态",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B144-loading.svg",
+      "svg/light/common/B144-loading.svg",
+      "svg/dark/common/B144-loading.svg"
+    ]
+  },
+  "B145": {
+    "name": "scene",
+    "label": "场景",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B145-scene.svg",
+      "svg/light/common/B145-scene.svg",
+      "svg/dark/common/B145-scene.svg"
+    ]
+  },
+  "B146": {
+    "name": "move",
+    "label": "移动",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B146-move.svg",
+      "svg/light/common/B146-move.svg",
+      "svg/dark/common/B146-move.svg"
+    ]
+  },
+  "B147": {
+    "name": "rotate",
+    "label": "旋转",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B147-rotate.svg",
+      "svg/light/common/B147-rotate.svg",
+      "svg/dark/common/B147-rotate.svg"
+    ]
+  },
+  "B148": {
+    "name": "scale",
+    "label": "缩放",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B148-scale.svg",
+      "svg/light/common/B148-scale.svg",
+      "svg/dark/common/B148-scale.svg"
+    ]
+  },
+  "B149": {
+    "name": "pivot",
+    "label": "轴向",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B149-pivot.svg",
+      "svg/light/common/B149-pivot.svg",
+      "svg/dark/common/B149-pivot.svg"
+    ]
+  },
+  "B150": {
+    "name": "gridplane",
+    "label": "网格",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B150-gridplane.svg",
+      "svg/light/common/B150-gridplane.svg",
+      "svg/dark/common/B150-gridplane.svg"
+    ]
+  },
+  "B151": {
+    "name": "hierarchy",
+    "label": "层级",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B151-hierarchy.svg",
+      "svg/light/common/B151-hierarchy.svg",
+      "svg/dark/common/B151-hierarchy.svg"
+    ]
+  },
+  "B152": {
+    "name": "prefab",
+    "label": "预制件",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B152-prefab.svg",
+      "svg/light/common/B152-prefab.svg",
+      "svg/dark/common/B152-prefab.svg"
+    ]
+  },
+  "B153": {
+    "name": "material",
+    "label": "材质",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B153-material.svg",
+      "svg/light/common/B153-material.svg",
+      "svg/dark/common/B153-material.svg"
+    ]
+  },
+  "B154": {
+    "name": "wand",
+    "label": "辅助",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B154-wand.svg",
+      "svg/light/common/B154-wand.svg",
+      "svg/dark/common/B154-wand.svg"
+    ]
+  },
+  "B155": {
+    "name": "lamp",
+    "label": "灯光",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B155-lamp.svg",
+      "svg/light/common/B155-lamp.svg",
+      "svg/dark/common/B155-lamp.svg"
+    ]
+  },
+  "B156": {
+    "name": "terrain",
+    "label": "地形",
+    "group": "场景与制作",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B156-terrain.svg",
+      "svg/light/common/B156-terrain.svg",
+      "svg/dark/common/B156-terrain.svg"
+    ]
+  },
+  "B157": {
+    "name": "terminal",
+    "label": "终端",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B157-terminal.svg",
+      "svg/light/common/B157-terminal.svg",
+      "svg/dark/common/B157-terminal.svg"
+    ]
+  },
+  "B158": {
+    "name": "branch",
+    "label": "分支",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B158-branch.svg",
+      "svg/light/common/B158-branch.svg",
+      "svg/dark/common/B158-branch.svg"
+    ]
+  },
+  "B159": {
+    "name": "test",
+    "label": "测试",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B159-test.svg",
+      "svg/light/common/B159-test.svg",
+      "svg/dark/common/B159-test.svg"
+    ]
+  },
+  "B160": {
+    "name": "hammer",
+    "label": "构建",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B160-hammer.svg",
+      "svg/light/common/B160-hammer.svg",
+      "svg/dark/common/B160-hammer.svg"
+    ]
+  },
+  "B161": {
+    "name": "puzzle",
+    "label": "扩展",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B161-puzzle.svg",
+      "svg/light/common/B161-puzzle.svg",
+      "svg/dark/common/B161-puzzle.svg"
+    ]
+  },
+  "B162": {
+    "name": "console",
+    "label": "控制台",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B162-console.svg",
+      "svg/light/common/B162-console.svg",
+      "svg/dark/common/B162-console.svg"
+    ]
+  },
+  "B163": {
+    "name": "server",
+    "label": "服务器",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B163-server.svg",
+      "svg/light/common/B163-server.svg",
+      "svg/dark/common/B163-server.svg"
+    ]
+  },
+  "B164": {
+    "name": "chip",
+    "label": "处理器",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B164-chip.svg",
+      "svg/light/common/B164-chip.svg",
+      "svg/dark/common/B164-chip.svg"
+    ]
+  },
+  "B165": {
+    "name": "disk",
+    "label": "磁盘",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B165-disk.svg",
+      "svg/light/common/B165-disk.svg",
+      "svg/dark/common/B165-disk.svg"
+    ]
+  },
+  "B166": {
+    "name": "monitorline",
+    "label": "监控",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B166-monitorline.svg",
+      "svg/light/common/B166-monitorline.svg",
+      "svg/dark/common/B166-monitorline.svg"
+    ]
+  },
+  "B167": {
+    "name": "focus",
+    "label": "聚焦",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B167-focus.svg",
+      "svg/light/common/B167-focus.svg",
+      "svg/dark/common/B167-focus.svg"
+    ]
+  },
+  "B168": {
+    "name": "compare",
+    "label": "对照",
+    "group": "工具与诊断",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B168-compare.svg",
+      "svg/light/common/B168-compare.svg",
+      "svg/dark/common/B168-compare.svg"
+    ]
+  },
+  "B169": {
+    "name": "bookopen",
+    "label": "书稿",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B169-bookopen.svg",
+      "svg/light/common/B169-bookopen.svg",
+      "svg/dark/common/B169-bookopen.svg"
+    ]
+  },
+  "B170": {
+    "name": "note",
+    "label": "笔记",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B170-note.svg",
+      "svg/light/common/B170-note.svg",
+      "svg/dark/common/B170-note.svg"
+    ]
+  },
+  "B171": {
+    "name": "quote",
+    "label": "引用",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B171-quote.svg",
+      "svg/light/common/B171-quote.svg",
+      "svg/dark/common/B171-quote.svg"
+    ]
+  },
+  "B172": {
+    "name": "chapter",
+    "label": "目录",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B172-chapter.svg",
+      "svg/light/common/B172-chapter.svg",
+      "svg/dark/common/B172-chapter.svg"
+    ]
+  },
+  "B173": {
+    "name": "font",
+    "label": "字号",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B173-font.svg",
+      "svg/light/common/B173-font.svg",
+      "svg/dark/common/B173-font.svg"
+    ]
+  },
+  "B174": {
+    "name": "feather",
+    "label": "灵感笔",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B174-feather.svg",
+      "svg/light/common/B174-feather.svg",
+      "svg/dark/common/B174-feather.svg"
+    ]
+  },
+  "B175": {
+    "name": "pinboard",
+    "label": "固定",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B175-pinboard.svg",
+      "svg/light/common/B175-pinboard.svg",
+      "svg/dark/common/B175-pinboard.svg"
+    ]
+  },
+  "B176": {
+    "name": "timerange",
+    "label": "周期",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B176-timerange.svg",
+      "svg/light/common/B176-timerange.svg",
+      "svg/dark/common/B176-timerange.svg"
+    ]
+  },
+  "B177": {
+    "name": "fact",
+    "label": "资料卡",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B177-fact.svg",
+      "svg/light/common/B177-fact.svg",
+      "svg/dark/common/B177-fact.svg"
+    ]
+  },
+  "B178": {
+    "name": "label",
+    "label": "批注",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B178-label.svg",
+      "svg/light/common/B178-label.svg",
+      "svg/dark/common/B178-label.svg"
+    ]
+  },
+  "B179": {
+    "name": "mark",
+    "label": "校对",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B179-mark.svg",
+      "svg/light/common/B179-mark.svg",
+      "svg/dark/common/B179-mark.svg"
+    ]
+  },
+  "B180": {
+    "name": "lightbeam",
+    "label": "光路",
+    "group": "创作与阅读",
+    "family": "base",
+    "files": [
+      "svg/mono/common/B180-lightbeam.svg",
+      "svg/light/common/B180-lightbeam.svg",
+      "svg/dark/common/B180-lightbeam.svg"
+    ]
+  },
+  "F01": {
+    "name": "orbit",
+    "label": "环绕视角",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F01-orbit.svg",
+      "svg/light/forge/F01-orbit.svg",
+      "svg/dark/forge/F01-orbit.svg"
+    ]
+  },
+  "F02": {
+    "name": "pan-view",
+    "label": "平移视图",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F02-pan-view.svg",
+      "svg/light/forge/F02-pan-view.svg",
+      "svg/dark/forge/F02-pan-view.svg"
+    ]
+  },
+  "F03": {
+    "name": "dolly",
+    "label": "推拉视角",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F03-dolly.svg",
+      "svg/light/forge/F03-dolly.svg",
+      "svg/dark/forge/F03-dolly.svg"
+    ]
+  },
+  "F04": {
+    "name": "frame-all",
+    "label": "显示全部",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F04-frame-all.svg",
+      "svg/light/forge/F04-frame-all.svg",
+      "svg/dark/forge/F04-frame-all.svg"
+    ]
+  },
+  "F05": {
+    "name": "frame-object",
+    "label": "聚焦对象",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F05-frame-object.svg",
+      "svg/light/forge/F05-frame-object.svg",
+      "svg/dark/forge/F05-frame-object.svg"
+    ]
+  },
+  "F06": {
+    "name": "orthographic",
+    "label": "正交视图",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F06-orthographic.svg",
+      "svg/light/forge/F06-orthographic.svg",
+      "svg/dark/forge/F06-orthographic.svg"
+    ]
+  },
+  "F07": {
+    "name": "perspective",
+    "label": "透视视图",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F07-perspective.svg",
+      "svg/light/forge/F07-perspective.svg",
+      "svg/dark/forge/F07-perspective.svg"
+    ]
+  },
+  "F08": {
+    "name": "four-views",
+    "label": "四视图",
+    "group": "视口导航",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F08-four-views.svg",
+      "svg/light/forge/F08-four-views.svg",
+      "svg/dark/forge/F08-four-views.svg"
+    ]
+  },
+  "F09": {
+    "name": "translate-axis",
+    "label": "轴向移动",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F09-translate-axis.svg",
+      "svg/light/forge/F09-translate-axis.svg",
+      "svg/dark/forge/F09-translate-axis.svg"
+    ]
+  },
+  "F10": {
+    "name": "rotate-object",
+    "label": "旋转对象",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F10-rotate-object.svg",
+      "svg/light/forge/F10-rotate-object.svg",
+      "svg/dark/forge/F10-rotate-object.svg"
+    ]
+  },
+  "F11": {
+    "name": "scale-uniform",
+    "label": "等比缩放",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F11-scale-uniform.svg",
+      "svg/light/forge/F11-scale-uniform.svg",
+      "svg/dark/forge/F11-scale-uniform.svg"
+    ]
+  },
+  "F12": {
+    "name": "pivot-origin",
+    "label": "编辑枢轴",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F12-pivot-origin.svg",
+      "svg/light/forge/F12-pivot-origin.svg",
+      "svg/dark/forge/F12-pivot-origin.svg"
+    ]
+  },
+  "F13": {
+    "name": "space-local",
+    "label": "局部坐标",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F13-space-local.svg",
+      "svg/light/forge/F13-space-local.svg",
+      "svg/dark/forge/F13-space-local.svg"
+    ]
+  },
+  "F14": {
+    "name": "space-world",
+    "label": "世界坐标",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F14-space-world.svg",
+      "svg/light/forge/F14-space-world.svg",
+      "svg/dark/forge/F14-space-world.svg"
+    ]
+  },
+  "F15": {
+    "name": "snap-vertex",
+    "label": "顶点吸附",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F15-snap-vertex.svg",
+      "svg/light/forge/F15-snap-vertex.svg",
+      "svg/dark/forge/F15-snap-vertex.svg"
+    ]
+  },
+  "F16": {
+    "name": "snap-grid",
+    "label": "网格吸附",
+    "group": "变换与吸附",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F16-snap-grid.svg",
+      "svg/light/forge/F16-snap-grid.svg",
+      "svg/dark/forge/F16-snap-grid.svg"
+    ]
+  },
+  "F17": {
+    "name": "new-entity",
+    "label": "新建对象",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F17-new-entity.svg",
+      "svg/light/forge/F17-new-entity.svg",
+      "svg/dark/forge/F17-new-entity.svg"
+    ]
+  },
+  "F18": {
+    "name": "group-objects",
+    "label": "对象编组",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F18-group-objects.svg",
+      "svg/light/forge/F18-group-objects.svg",
+      "svg/dark/forge/F18-group-objects.svg"
+    ]
+  },
+  "F19": {
+    "name": "set-parent",
+    "label": "设为父级",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F19-set-parent.svg",
+      "svg/light/forge/F19-set-parent.svg",
+      "svg/dark/forge/F19-set-parent.svg"
+    ]
+  },
+  "F20": {
+    "name": "unlink-parent",
+    "label": "解除父级",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F20-unlink-parent.svg",
+      "svg/light/forge/F20-unlink-parent.svg",
+      "svg/dark/forge/F20-unlink-parent.svg"
+    ]
+  },
+  "F21": {
+    "name": "prefab-instance",
+    "label": "预制件实例",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F21-prefab-instance.svg",
+      "svg/light/forge/F21-prefab-instance.svg",
+      "svg/dark/forge/F21-prefab-instance.svg"
+    ]
+  },
+  "F22": {
+    "name": "apply-prefab",
+    "label": "应用覆盖",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F22-apply-prefab.svg",
+      "svg/light/forge/F22-apply-prefab.svg",
+      "svg/dark/forge/F22-apply-prefab.svg"
+    ]
+  },
+  "F23": {
+    "name": "revert-prefab",
+    "label": "还原预制件",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F23-revert-prefab.svg",
+      "svg/light/forge/F23-revert-prefab.svg",
+      "svg/dark/forge/F23-revert-prefab.svg"
+    ]
+  },
+  "F24": {
+    "name": "isolate",
+    "label": "隔离查看",
+    "group": "场景与对象",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F24-isolate.svg",
+      "svg/light/forge/F24-isolate.svg",
+      "svg/dark/forge/F24-isolate.svg"
+    ]
+  },
+  "F25": {
+    "name": "vertex",
+    "label": "顶点模式",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F25-vertex.svg",
+      "svg/light/forge/F25-vertex.svg",
+      "svg/dark/forge/F25-vertex.svg"
+    ]
+  },
+  "F26": {
+    "name": "edge",
+    "label": "边线模式",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F26-edge.svg",
+      "svg/light/forge/F26-edge.svg",
+      "svg/dark/forge/F26-edge.svg"
+    ]
+  },
+  "F27": {
+    "name": "face",
+    "label": "面模式",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F27-face.svg",
+      "svg/light/forge/F27-face.svg",
+      "svg/dark/forge/F27-face.svg"
+    ]
+  },
+  "F28": {
+    "name": "wireframe",
+    "label": "线框模式",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F28-wireframe.svg",
+      "svg/light/forge/F28-wireframe.svg",
+      "svg/dark/forge/F28-wireframe.svg"
+    ]
+  },
+  "F29": {
+    "name": "extrude",
+    "label": "挤出面",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F29-extrude.svg",
+      "svg/light/forge/F29-extrude.svg",
+      "svg/dark/forge/F29-extrude.svg"
+    ]
+  },
+  "F30": {
+    "name": "bevel",
+    "label": "倒角",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F30-bevel.svg",
+      "svg/light/forge/F30-bevel.svg",
+      "svg/dark/forge/F30-bevel.svg"
+    ]
+  },
+  "F31": {
+    "name": "loop-cut",
+    "label": "环切",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F31-loop-cut.svg",
+      "svg/light/forge/F31-loop-cut.svg",
+      "svg/dark/forge/F31-loop-cut.svg"
+    ]
+  },
+  "F32": {
+    "name": "normals",
+    "label": "显示法线",
+    "group": "网格编辑",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F32-normals.svg",
+      "svg/light/forge/F32-normals.svg",
+      "svg/dark/forge/F32-normals.svg"
+    ]
+  },
+  "F33": {
+    "name": "directional",
+    "label": "平行光",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F33-directional.svg",
+      "svg/light/forge/F33-directional.svg",
+      "svg/dark/forge/F33-directional.svg"
+    ]
+  },
+  "F34": {
+    "name": "point-light",
+    "label": "点光源",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F34-point-light.svg",
+      "svg/light/forge/F34-point-light.svg",
+      "svg/dark/forge/F34-point-light.svg"
+    ]
+  },
+  "F35": {
+    "name": "spot",
+    "label": "聚光灯",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F35-spot.svg",
+      "svg/light/forge/F35-spot.svg",
+      "svg/dark/forge/F35-spot.svg"
+    ]
+  },
+  "F36": {
+    "name": "area",
+    "label": "面光源",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F36-area.svg",
+      "svg/light/forge/F36-area.svg",
+      "svg/dark/forge/F36-area.svg"
+    ]
+  },
+  "F37": {
+    "name": "scene-camera",
+    "label": "场景相机",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F37-scene-camera.svg",
+      "svg/light/forge/F37-scene-camera.svg",
+      "svg/dark/forge/F37-scene-camera.svg"
+    ]
+  },
+  "F38": {
+    "name": "cast-shadow",
+    "label": "投射阴影",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F38-cast-shadow.svg",
+      "svg/light/forge/F38-cast-shadow.svg",
+      "svg/dark/forge/F38-cast-shadow.svg"
+    ]
+  },
+  "F39": {
+    "name": "skybox",
+    "label": "天空盒",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F39-skybox.svg",
+      "svg/light/forge/F39-skybox.svg",
+      "svg/dark/forge/F39-skybox.svg"
+    ]
+  },
+  "F40": {
+    "name": "bake-light",
+    "label": "烘焙光照",
+    "group": "灯光与相机",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F40-bake-light.svg",
+      "svg/light/forge/F40-bake-light.svg",
+      "svg/dark/forge/F40-bake-light.svg"
+    ]
+  },
+  "F41": {
+    "name": "shader",
+    "label": "着色器",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F41-shader.svg",
+      "svg/light/forge/F41-shader.svg",
+      "svg/dark/forge/F41-shader.svg"
+    ]
+  },
+  "F42": {
+    "name": "texture-map",
+    "label": "纹理贴图",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F42-texture-map.svg",
+      "svg/light/forge/F42-texture-map.svg",
+      "svg/dark/forge/F42-texture-map.svg"
+    ]
+  },
+  "F43": {
+    "name": "metallic",
+    "label": "金属度",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F43-metallic.svg",
+      "svg/light/forge/F43-metallic.svg",
+      "svg/dark/forge/F43-metallic.svg"
+    ]
+  },
+  "F44": {
+    "name": "roughness",
+    "label": "粗糙度",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F44-roughness.svg",
+      "svg/light/forge/F44-roughness.svg",
+      "svg/dark/forge/F44-roughness.svg"
+    ]
+  },
+  "F45": {
+    "name": "rigid-body",
+    "label": "刚体",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F45-rigid-body.svg",
+      "svg/light/forge/F45-rigid-body.svg",
+      "svg/dark/forge/F45-rigid-body.svg"
+    ]
+  },
+  "F46": {
+    "name": "box-collider",
+    "label": "盒碰撞体",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F46-box-collider.svg",
+      "svg/light/forge/F46-box-collider.svg",
+      "svg/dark/forge/F46-box-collider.svg"
+    ]
+  },
+  "F47": {
+    "name": "sphere-collider",
+    "label": "球碰撞体",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F47-sphere-collider.svg",
+      "svg/light/forge/F47-sphere-collider.svg",
+      "svg/dark/forge/F47-sphere-collider.svg"
+    ]
+  },
+  "F48": {
+    "name": "trigger-zone",
+    "label": "触发区",
+    "group": "材质与物理",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F48-trigger-zone.svg",
+      "svg/light/forge/F48-trigger-zone.svg",
+      "svg/dark/forge/F48-trigger-zone.svg"
+    ]
+  },
+  "F49": {
+    "name": "skeleton",
+    "label": "骨骼绑定",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F49-skeleton.svg",
+      "svg/light/forge/F49-skeleton.svg",
+      "svg/dark/forge/F49-skeleton.svg"
+    ]
+  },
+  "F50": {
+    "name": "keyframe-add",
+    "label": "插入关键帧",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F50-keyframe-add.svg",
+      "svg/light/forge/F50-keyframe-add.svg",
+      "svg/dark/forge/F50-keyframe-add.svg"
+    ]
+  },
+  "F51": {
+    "name": "curve-editor",
+    "label": "曲线编辑",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F51-curve-editor.svg",
+      "svg/light/forge/F51-curve-editor.svg",
+      "svg/dark/forge/F51-curve-editor.svg"
+    ]
+  },
+  "F52": {
+    "name": "timeline",
+    "label": "时间轴",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F52-timeline.svg",
+      "svg/light/forge/F52-timeline.svg",
+      "svg/dark/forge/F52-timeline.svg"
+    ]
+  },
+  "F53": {
+    "name": "state-machine",
+    "label": "状态机",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F53-state-machine.svg",
+      "svg/light/forge/F53-state-machine.svg",
+      "svg/dark/forge/F53-state-machine.svg"
+    ]
+  },
+  "F54": {
+    "name": "script-attach",
+    "label": "挂载脚本",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F54-script-attach.svg",
+      "svg/light/forge/F54-script-attach.svg",
+      "svg/dark/forge/F54-script-attach.svg"
+    ]
+  },
+  "F55": {
+    "name": "script-diff",
+    "label": "代码差异",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F55-script-diff.svg",
+      "svg/light/forge/F55-script-diff.svg",
+      "svg/dark/forge/F55-script-diff.svg"
+    ]
+  },
+  "F56": {
+    "name": "breakpoint",
+    "label": "断点",
+    "group": "动画与脚本",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F56-breakpoint.svg",
+      "svg/light/forge/F56-breakpoint.svg",
+      "svg/dark/forge/F56-breakpoint.svg"
+    ]
+  },
+  "F57": {
+    "name": "play-scene",
+    "label": "运行场景",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F57-play-scene.svg",
+      "svg/light/forge/F57-play-scene.svg",
+      "svg/dark/forge/F57-play-scene.svg"
+    ]
+  },
+  "F58": {
+    "name": "step-frame",
+    "label": "单帧步进",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F58-step-frame.svg",
+      "svg/light/forge/F58-step-frame.svg",
+      "svg/dark/forge/F58-step-frame.svg"
+    ]
+  },
+  "F59": {
+    "name": "stop-scene",
+    "label": "停止运行",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F59-stop-scene.svg",
+      "svg/light/forge/F59-stop-scene.svg",
+      "svg/dark/forge/F59-stop-scene.svg"
+    ]
+  },
+  "F60": {
+    "name": "console-log",
+    "label": "运行日志",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F60-console-log.svg",
+      "svg/light/forge/F60-console-log.svg",
+      "svg/dark/forge/F60-console-log.svg"
+    ]
+  },
+  "F61": {
+    "name": "profiler",
+    "label": "性能分析",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F61-profiler.svg",
+      "svg/light/forge/F61-profiler.svg",
+      "svg/dark/forge/F61-profiler.svg"
+    ]
+  },
+  "F62": {
+    "name": "test-suite",
+    "label": "运行测试",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F62-test-suite.svg",
+      "svg/light/forge/F62-test-suite.svg",
+      "svg/dark/forge/F62-test-suite.svg"
+    ]
+  },
+  "F63": {
+    "name": "build-target",
+    "label": "构建目标",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F63-build-target.svg",
+      "svg/light/forge/F63-build-target.svg",
+      "svg/dark/forge/F63-build-target.svg"
+    ]
+  },
+  "F64": {
+    "name": "deploy",
+    "label": "发布版本",
+    "group": "调试与构建",
+    "family": "forge",
+    "files": [
+      "svg/mono/forge/F64-deploy.svg",
+      "svg/light/forge/F64-deploy.svg",
+      "svg/dark/forge/F64-deploy.svg"
+    ]
+  },
+  "I01": {
+    "name": "prompt",
+    "label": "创作描述",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I01-prompt.svg",
+      "svg/light/image-studio/I01-prompt.svg",
+      "svg/dark/image-studio/I01-prompt.svg"
+    ]
+  },
+  "I02": {
+    "name": "reference",
+    "label": "参考图",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I02-reference.svg",
+      "svg/light/image-studio/I02-reference.svg",
+      "svg/dark/image-studio/I02-reference.svg"
+    ]
+  },
+  "I03": {
+    "name": "variations",
+    "label": "生成变体",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I03-variations.svg",
+      "svg/light/image-studio/I03-variations.svg",
+      "svg/dark/image-studio/I03-variations.svg"
+    ]
+  },
+  "I04": {
+    "name": "seed-lock",
+    "label": "锁定种子",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I04-seed-lock.svg",
+      "svg/light/image-studio/I04-seed-lock.svg",
+      "svg/dark/image-studio/I04-seed-lock.svg"
+    ]
+  },
+  "I05": {
+    "name": "blend-refs",
+    "label": "融合参考",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I05-blend-refs.svg",
+      "svg/light/image-studio/I05-blend-refs.svg",
+      "svg/dark/image-studio/I05-blend-refs.svg"
+    ]
+  },
+  "I06": {
+    "name": "workflow",
+    "label": "创作编排",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I06-workflow.svg",
+      "svg/light/image-studio/I06-workflow.svg",
+      "svg/dark/image-studio/I06-workflow.svg"
+    ]
+  },
+  "I07": {
+    "name": "regenerate",
+    "label": "再生成",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I07-regenerate.svg",
+      "svg/light/image-studio/I07-regenerate.svg",
+      "svg/dark/image-studio/I07-regenerate.svg"
+    ]
+  },
+  "I08": {
+    "name": "task-cost",
+    "label": "任务费用",
+    "group": "创作编排",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I08-task-cost.svg",
+      "svg/light/image-studio/I08-task-cost.svg",
+      "svg/dark/image-studio/I08-task-cost.svg"
+    ]
+  },
+  "I09": {
+    "name": "new-layer",
+    "label": "新建图层",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I09-new-layer.svg",
+      "svg/light/image-studio/I09-new-layer.svg",
+      "svg/dark/image-studio/I09-new-layer.svg"
+    ]
+  },
+  "I10": {
+    "name": "layer-group",
+    "label": "图层分组",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I10-layer-group.svg",
+      "svg/light/image-studio/I10-layer-group.svg",
+      "svg/dark/image-studio/I10-layer-group.svg"
+    ]
+  },
+  "I11": {
+    "name": "duplicate-layer",
+    "label": "复制图层",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I11-duplicate-layer.svg",
+      "svg/light/image-studio/I11-duplicate-layer.svg",
+      "svg/dark/image-studio/I11-duplicate-layer.svg"
+    ]
+  },
+  "I12": {
+    "name": "merge-down",
+    "label": "向下合并",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I12-merge-down.svg",
+      "svg/light/image-studio/I12-merge-down.svg",
+      "svg/dark/image-studio/I12-merge-down.svg"
+    ]
+  },
+  "I13": {
+    "name": "flatten",
+    "label": "拼合图层",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I13-flatten.svg",
+      "svg/light/image-studio/I13-flatten.svg",
+      "svg/dark/image-studio/I13-flatten.svg"
+    ]
+  },
+  "I14": {
+    "name": "clipping-mask",
+    "label": "剪贴蒙版",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I14-clipping-mask.svg",
+      "svg/light/image-studio/I14-clipping-mask.svg",
+      "svg/dark/image-studio/I14-clipping-mask.svg"
+    ]
+  },
+  "I15": {
+    "name": "blend-mode",
+    "label": "混合模式",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I15-blend-mode.svg",
+      "svg/light/image-studio/I15-blend-mode.svg",
+      "svg/dark/image-studio/I15-blend-mode.svg"
+    ]
+  },
+  "I16": {
+    "name": "lock-alpha",
+    "label": "锁定透明",
+    "group": "图层管理",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I16-lock-alpha.svg",
+      "svg/light/image-studio/I16-lock-alpha.svg",
+      "svg/dark/image-studio/I16-lock-alpha.svg"
+    ]
+  },
+  "I17": {
+    "name": "rect-select",
+    "label": "矩形选区",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I17-rect-select.svg",
+      "svg/light/image-studio/I17-rect-select.svg",
+      "svg/dark/image-studio/I17-rect-select.svg"
+    ]
+  },
+  "I18": {
+    "name": "ellipse",
+    "label": "椭圆选区",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I18-ellipse.svg",
+      "svg/light/image-studio/I18-ellipse.svg",
+      "svg/dark/image-studio/I18-ellipse.svg"
+    ]
+  },
+  "I19": {
+    "name": "lasso",
+    "label": "自由套索",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I19-lasso.svg",
+      "svg/light/image-studio/I19-lasso.svg",
+      "svg/dark/image-studio/I19-lasso.svg"
+    ]
+  },
+  "I20": {
+    "name": "polygon-lasso",
+    "label": "多边形套索",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I20-polygon-lasso.svg",
+      "svg/light/image-studio/I20-polygon-lasso.svg",
+      "svg/dark/image-studio/I20-polygon-lasso.svg"
+    ]
+  },
+  "I21": {
+    "name": "magic-wand",
+    "label": "魔棒",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I21-magic-wand.svg",
+      "svg/light/image-studio/I21-magic-wand.svg",
+      "svg/dark/image-studio/I21-magic-wand.svg"
+    ]
+  },
+  "I22": {
+    "name": "select-subject",
+    "label": "选择主体",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I22-select-subject.svg",
+      "svg/light/image-studio/I22-select-subject.svg",
+      "svg/dark/image-studio/I22-select-subject.svg"
+    ]
+  },
+  "I23": {
+    "name": "invert-selection",
+    "label": "反选",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I23-invert-selection.svg",
+      "svg/light/image-studio/I23-invert-selection.svg",
+      "svg/dark/image-studio/I23-invert-selection.svg"
+    ]
+  },
+  "I24": {
+    "name": "feather",
+    "label": "选区羽化",
+    "group": "选区工具",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I24-feather.svg",
+      "svg/light/image-studio/I24-feather.svg",
+      "svg/dark/image-studio/I24-feather.svg"
+    ]
+  },
+  "I25": {
+    "name": "layer-mask",
+    "label": "图层蒙版",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I25-layer-mask.svg",
+      "svg/light/image-studio/I25-layer-mask.svg",
+      "svg/dark/image-studio/I25-layer-mask.svg"
+    ]
+  },
+  "I26": {
+    "name": "mask-add",
+    "label": "添加蒙版",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I26-mask-add.svg",
+      "svg/light/image-studio/I26-mask-add.svg",
+      "svg/dark/image-studio/I26-mask-add.svg"
+    ]
+  },
+  "I27": {
+    "name": "mask-subtract",
+    "label": "减去蒙版",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I27-mask-subtract.svg",
+      "svg/light/image-studio/I27-mask-subtract.svg",
+      "svg/dark/image-studio/I27-mask-subtract.svg"
+    ]
+  },
+  "I28": {
+    "name": "mask-intersect",
+    "label": "蒙版相交",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I28-mask-intersect.svg",
+      "svg/light/image-studio/I28-mask-intersect.svg",
+      "svg/dark/image-studio/I28-mask-intersect.svg"
+    ]
+  },
+  "I29": {
+    "name": "linear-mask",
+    "label": "线性渐变",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I29-linear-mask.svg",
+      "svg/light/image-studio/I29-linear-mask.svg",
+      "svg/dark/image-studio/I29-linear-mask.svg"
+    ]
+  },
+  "I30": {
+    "name": "radial-mask",
+    "label": "径向渐变",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I30-radial-mask.svg",
+      "svg/light/image-studio/I30-radial-mask.svg",
+      "svg/dark/image-studio/I30-radial-mask.svg"
+    ]
+  },
+  "I31": {
+    "name": "mask-brush",
+    "label": "画笔蒙版",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I31-mask-brush.svg",
+      "svg/light/image-studio/I31-mask-brush.svg",
+      "svg/dark/image-studio/I31-mask-brush.svg"
+    ]
+  },
+  "I32": {
+    "name": "mask-overlay",
+    "label": "显示蒙版",
+    "group": "局部蒙版",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I32-mask-overlay.svg",
+      "svg/light/image-studio/I32-mask-overlay.svg",
+      "svg/dark/image-studio/I32-mask-overlay.svg"
+    ]
+  },
+  "I33": {
+    "name": "crop-ratio",
+    "label": "比例裁切",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I33-crop-ratio.svg",
+      "svg/light/image-studio/I33-crop-ratio.svg",
+      "svg/dark/image-studio/I33-crop-ratio.svg"
+    ]
+  },
+  "I34": {
+    "name": "straighten",
+    "label": "拉直校正",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I34-straighten.svg",
+      "svg/light/image-studio/I34-straighten.svg",
+      "svg/dark/image-studio/I34-straighten.svg"
+    ]
+  },
+  "I35": {
+    "name": "warp",
+    "label": "透视校正",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I35-warp.svg",
+      "svg/light/image-studio/I35-warp.svg",
+      "svg/dark/image-studio/I35-warp.svg"
+    ]
+  },
+  "I36": {
+    "name": "eyedropper",
+    "label": "吸管取色",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I36-eyedropper.svg",
+      "svg/light/image-studio/I36-eyedropper.svg",
+      "svg/dark/image-studio/I36-eyedropper.svg"
+    ]
+  },
+  "I37": {
+    "name": "heal",
+    "label": "污点修复",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I37-heal.svg",
+      "svg/light/image-studio/I37-heal.svg",
+      "svg/dark/image-studio/I37-heal.svg"
+    ]
+  },
+  "I38": {
+    "name": "stamp",
+    "label": "仿制图章",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I38-stamp.svg",
+      "svg/light/image-studio/I38-stamp.svg",
+      "svg/dark/image-studio/I38-stamp.svg"
+    ]
+  },
+  "I39": {
+    "name": "eraser",
+    "label": "橡皮擦",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I39-eraser.svg",
+      "svg/light/image-studio/I39-eraser.svg",
+      "svg/dark/image-studio/I39-eraser.svg"
+    ]
+  },
+  "I40": {
+    "name": "outpaint",
+    "label": "智能扩图",
+    "group": "修图与几何",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I40-outpaint.svg",
+      "svg/light/image-studio/I40-outpaint.svg",
+      "svg/dark/image-studio/I40-outpaint.svg"
+    ]
+  },
+  "I41": {
+    "name": "histogram",
+    "label": "直方图",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I41-histogram.svg",
+      "svg/light/image-studio/I41-histogram.svg",
+      "svg/dark/image-studio/I41-histogram.svg"
+    ]
+  },
+  "I42": {
+    "name": "tone-curve",
+    "label": "色调曲线",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I42-tone-curve.svg",
+      "svg/light/image-studio/I42-tone-curve.svg",
+      "svg/dark/image-studio/I42-tone-curve.svg"
+    ]
+  },
+  "I43": {
+    "name": "levels",
+    "label": "色阶",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I43-levels.svg",
+      "svg/light/image-studio/I43-levels.svg",
+      "svg/dark/image-studio/I43-levels.svg"
+    ]
+  },
+  "I44": {
+    "name": "exposure",
+    "label": "曝光补偿",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I44-exposure.svg",
+      "svg/light/image-studio/I44-exposure.svg",
+      "svg/dark/image-studio/I44-exposure.svg"
+    ]
+  },
+  "I45": {
+    "name": "highlights",
+    "label": "高光",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I45-highlights.svg",
+      "svg/light/image-studio/I45-highlights.svg",
+      "svg/dark/image-studio/I45-highlights.svg"
+    ]
+  },
+  "I46": {
+    "name": "shadows",
+    "label": "阴影",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I46-shadows.svg",
+      "svg/light/image-studio/I46-shadows.svg",
+      "svg/dark/image-studio/I46-shadows.svg"
+    ]
+  },
+  "I47": {
+    "name": "temperature",
+    "label": "色温",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I47-temperature.svg",
+      "svg/light/image-studio/I47-temperature.svg",
+      "svg/dark/image-studio/I47-temperature.svg"
+    ]
+  },
+  "I48": {
+    "name": "hsl",
+    "label": "HSL 调色",
+    "group": "光线与色彩",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I48-hsl.svg",
+      "svg/light/image-studio/I48-hsl.svg",
+      "svg/dark/image-studio/I48-hsl.svg"
+    ]
+  },
+  "I49": {
+    "name": "side-compare",
+    "label": "并排对比",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I49-side-compare.svg",
+      "svg/light/image-studio/I49-side-compare.svg",
+      "svg/dark/image-studio/I49-side-compare.svg"
+    ]
+  },
+  "I50": {
+    "name": "overlay-compare",
+    "label": "叠加对比",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I50-overlay-compare.svg",
+      "svg/light/image-studio/I50-overlay-compare.svg",
+      "svg/dark/image-studio/I50-overlay-compare.svg"
+    ]
+  },
+  "I51": {
+    "name": "wipe-compare",
+    "label": "滑动分屏",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I51-wipe-compare.svg",
+      "svg/light/image-studio/I51-wipe-compare.svg",
+      "svg/dark/image-studio/I51-wipe-compare.svg"
+    ]
+  },
+  "I52": {
+    "name": "sync-zoom",
+    "label": "同步缩放",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I52-sync-zoom.svg",
+      "svg/light/image-studio/I52-sync-zoom.svg",
+      "svg/dark/image-studio/I52-sync-zoom.svg"
+    ]
+  },
+  "I53": {
+    "name": "original",
+    "label": "查看原片",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I53-original.svg",
+      "svg/light/image-studio/I53-original.svg",
+      "svg/dark/image-studio/I53-original.svg"
+    ]
+  },
+  "I54": {
+    "name": "rank",
+    "label": "候选评分",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I54-rank.svg",
+      "svg/light/image-studio/I54-rank.svg",
+      "svg/dark/image-studio/I54-rank.svg"
+    ]
+  },
+  "I55": {
+    "name": "quality-check",
+    "label": "画面检查",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I55-quality-check.svg",
+      "svg/light/image-studio/I55-quality-check.svg",
+      "svg/dark/image-studio/I55-quality-check.svg"
+    ]
+  },
+  "I56": {
+    "name": "accept",
+    "label": "确认采纳",
+    "group": "比较与复核",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I56-accept.svg",
+      "svg/light/image-studio/I56-accept.svg",
+      "svg/dark/image-studio/I56-accept.svg"
+    ]
+  },
+  "I57": {
+    "name": "history-round",
+    "label": "创作轮次",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I57-history-round.svg",
+      "svg/light/image-studio/I57-history-round.svg",
+      "svg/dark/image-studio/I57-history-round.svg"
+    ]
+  },
+  "I58": {
+    "name": "job-queue",
+    "label": "任务队列",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I58-job-queue.svg",
+      "svg/light/image-studio/I58-job-queue.svg",
+      "svg/dark/image-studio/I58-job-queue.svg"
+    ]
+  },
+  "I59": {
+    "name": "resize",
+    "label": "输出尺寸",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I59-resize.svg",
+      "svg/light/image-studio/I59-resize.svg",
+      "svg/dark/image-studio/I59-resize.svg"
+    ]
+  },
+  "I60": {
+    "name": "color-profile",
+    "label": "色彩空间",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I60-color-profile.svg",
+      "svg/light/image-studio/I60-color-profile.svg",
+      "svg/dark/image-studio/I60-color-profile.svg"
+    ]
+  },
+  "I61": {
+    "name": "metadata",
+    "label": "元数据",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I61-metadata.svg",
+      "svg/light/image-studio/I61-metadata.svg",
+      "svg/dark/image-studio/I61-metadata.svg"
+    ]
+  },
+  "I62": {
+    "name": "watermark",
+    "label": "水印",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I62-watermark.svg",
+      "svg/light/image-studio/I62-watermark.svg",
+      "svg/dark/image-studio/I62-watermark.svg"
+    ]
+  },
+  "I63": {
+    "name": "batch-export",
+    "label": "批量导出",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I63-batch-export.svg",
+      "svg/light/image-studio/I63-batch-export.svg",
+      "svg/dark/image-studio/I63-batch-export.svg"
+    ]
+  },
+  "I64": {
+    "name": "delivery-box",
+    "label": "打包交付",
+    "group": "任务与交付",
+    "family": "image",
+    "files": [
+      "svg/mono/image-studio/I64-delivery-box.svg",
+      "svg/light/image-studio/I64-delivery-box.svg",
+      "svg/dark/image-studio/I64-delivery-box.svg"
+    ]
+  }
+}

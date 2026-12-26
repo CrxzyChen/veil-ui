@@ -1,0 +1,14 @@
+node_modules/
+.gradle/
+android/build/
+local.properties
+__pycache__/
+*.pyc
+*.keystore
+*.jks
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
